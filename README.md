@@ -4,6 +4,8 @@
 
 Most Arabic benchmarks test Modern Standard Arabic (فصحى), the Arabic of news and books. Real people in Saudi Arabia and the Gulf talk differently: «وش تبي؟», «تكفى», «يعطيك العافية». GulfBench measures how well free, open-weight language models understand that everyday dialect.
 
+Dataset on Hugging Face: [DeemAlmuhanna/gulfbench](https://huggingface.co/datasets/DeemAlmuhanna/gulfbench). Load it with `load_dataset("DeemAlmuhanna/gulfbench", split="test")`.
+
 ![leaderboard](results/leaderboard.png)
 
 ## Results
