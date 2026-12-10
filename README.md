@@ -1,105 +1,168 @@
-# GulfBench 🇸🇦
+# GulfBench
 
-**Do open AI models actually understand Gulf Arabic dialect?**
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-dataset-yellow.svg)](https://huggingface.co/datasets/DeemAlmuhanna/gulfbench)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-Most Arabic benchmarks test Modern Standard Arabic (فصحى), the Arabic of news and books. Real people in Saudi Arabia and the Gulf talk differently: «وش تبي؟», «تكفى», «يعطيك العافية». GulfBench measures how well free, open-weight language models understand that everyday dialect.
+A benchmark for measuring how well open-weight large language models understand Gulf and Saudi Arabic dialect.
 
-Dataset on Hugging Face: [DeemAlmuhanna/gulfbench](https://huggingface.co/datasets/DeemAlmuhanna/gulfbench). Load it with `load_dataset("DeemAlmuhanna/gulfbench", split="test")`.
+Existing Arabic evaluations focus almost entirely on Modern Standard Arabic (MSA). Everyday speech in Saudi Arabia and the wider Gulf differs from MSA in vocabulary, grammar and idiom, and many dialect words carry a different meaning in MSA. GulfBench isolates that gap with 150 multiple-choice questions, each reviewed by a native Saudi speaker.
 
-![leaderboard](results/leaderboard.png)
+- Dataset: [`DeemAlmuhanna/gulfbench`](https://huggingface.co/datasets/DeemAlmuhanna/gulfbench) on Hugging Face
+- Evaluation: log-likelihood scoring over answer letters, no judge model
+- Models evaluated: 8 open-weight models from 0.5B to 9B parameters
 
-## Results
+![Leaderboard](results/leaderboard.png)
 
-150 questions, 4 choices each.
+## Leaderboard
+
+Accuracy on the full test set (150 questions, 4 options each).
 
 | Rank | Model | Overall | Vocabulary | Social phrases | Grammar | Proverbs |
-|---|---|---|---|---|---|---|
-| 1 | ALLaM-7B (Saudi) | **96.0%** | 97% | 97% | 100% | 90% |
-| 2 | SILMA-9B (Arabic-tuned) | **87.3%** | 87% | 87% | 94% | 84% |
-| 3 | Gemma-2-9B | **86.7%** | 87% | 83% | 89% | 87% |
-| 4 | Qwen2.5-7B | **81.3%** | 80% | 77% | 89% | 84% |
-| 5 | Qwen3-8B | **70.0%** | 68% | 60% | 72% | 84% |
-| 6 | Qwen2.5-1.5B | **62.7%** | 56% | 77% | 61% | 65% |
-| 7 | Llama-3.1-8B | **48.0%** | 47% | 33% | 67% | 55% |
-| 8 | Qwen2.5-0.5B | **34.7%** | 30% | 40% | 39% | 39% |
-| – | Random guessing | 32.7% | | | | |
+|---:|---|---:|---:|---:|---:|---:|
+| 1 | `humain-ai/ALLaM-7B-Instruct-preview` | **96.0** | 97.2 | 96.7 | 100.0 | 90.3 |
+| 2 | `silma-ai/SILMA-9B-Instruct-v1.0` | **87.3** | 87.3 | 86.7 | 94.4 | 83.9 |
+| 3 | `google/gemma-2-9b-it` | **86.7** | 87.3 | 83.3 | 88.9 | 87.1 |
+| 4 | `Qwen/Qwen2.5-7B-Instruct` | **81.3** | 80.3 | 76.7 | 88.9 | 83.9 |
+| 5 | `Qwen/Qwen3-8B` | **70.0** | 67.6 | 60.0 | 72.2 | 83.9 |
+| 6 | `Qwen/Qwen2.5-1.5B-Instruct` | **62.7** | 56.3 | 76.7 | 61.1 | 64.5 |
+| 7 | `meta-llama/Llama-3.1-8B-Instruct` | **48.0** | 46.5 | 33.3 | 66.7 | 54.8 |
+| 8 | `Qwen/Qwen2.5-0.5B-Instruct` | **34.7** | 29.6 | 40.0 | 38.9 | 38.7 |
+| - | Random baseline | 32.7 | 35.2 | 33.3 | 38.9 | 22.6 |
 
-## What we learned
+Models of 7B parameters and above were loaded in 4-bit (bitsandbytes NF4) on 2x NVIDIA T4. Gemma-2 and Llama-3.1 weights were loaded from the ungated `unsloth/` mirrors, which are identical to the official releases. Per-question predictions for every model are in [`results/`](results/).
 
-1. **The model built for Saudi Arabic wins clearly.** ALLaM-7B scored 96%, ahead of bigger general models. For dialect, *what* a model was trained on matters more than its size.
-2. **The ranking held when the test doubled.** Going from 78 to 150 questions left the order of models unchanged, which suggests the ranking is real and not noise.
-3. **Gulf words that mean something else in Standard Arabic are the hardest.** 7 of 8 models thought «الولد **يعيّي** ياكل» meant *he's tired*, not *he refuses*. 7 of 8 also missed «لا هنت» (thanks) and the future «بـ» in «بروح».
-4. **Newer isn't always better.** Qwen3-8B scored 11 points below the older Qwen2.5-7B.
-5. **Llama-3.1-8B mostly guesses.** It chose "A" on 107 of 150 questions, so its score reflects position bias more than understanding.
-6. **AI-written questions are easier than they look.** The 72 newer questions, written to be harder, were actually *easier* for most models (Qwen2.5-7B: 76% on the first 78, 88% on the new 72). Questions written by native speakers from real conversations are the next step.
+With 150 questions, one question is worth about 0.7 points. Differences of a few points should not be treated as significant.
 
-### Models fall for "false friends"
+## Findings
 
-Weaker models read dialect words as a similar-looking Standard Arabic word. Qwen2.5-1.5B got these wrong:
+1. **Training data matters more than scale.** ALLaM-7B, an Arabic-first model developed in Saudi Arabia, outperforms every larger model in the set, including the runner-up SILMA-9B by 8.7 points.
+2. **The ranking is stable.** Expanding the test set from 78 to 150 questions did not change the order of any model.
+3. **MSA "false friends" are the main failure mode.** Dialect words whose MSA reading differs cause most errors. In «الولد **يعيّي** ياكل» ("the boy refuses to eat"), 7 of 8 models chose the MSA sense "is tired". The same pattern appears for «لا هنت» (an expression of thanks) and the future-tense prefix «بـ» in «بروح».
+4. **Newer releases do not guarantee better dialect coverage.** Qwen3-8B scores 11.3 points below Qwen2.5-7B.
+5. **Some scores reflect position bias.** Llama-3.1-8B selects option A on 107 of 150 questions, while A is the correct answer for only 35.
+6. **Model-assisted question drafting produces easier items.** The second batch of 72 questions, written to be harder, was answered more accurately by most models than the first 78 (Qwen2.5-7B: 76% vs. 88%). Questions sourced from natural conversation are likely needed to increase difficulty.
 
-| Dialect | Real meaning | Model thought it meant |
+### Example errors
+
+Typical errors from `Qwen2.5-1.5B-Instruct`, where the model picks the MSA reading:
+
+| Sentence | Correct meaning | Model prediction |
 |---|---|---|
 | «**أبي** أروح البحر» | أريد (I want) | والدي (my father) |
 | «**تكفى** ساعدني» | أرجوك (please) | يكفي (enough) |
-| «أخوي **قاعد** يذاكر» | is studying right now | is sitting on a chair |
-| «فلان **راعي واجب**» | generous host | a student doing homework |
+| «أخوي **قاعد** يذاكر» | ongoing action (is studying) | physically sitting |
+| «فلان **راعي واجب**» | a generous host | a student doing homework |
 | «يا **فشلة**!» | how embarrassing | failing an exam |
 
-> ℹ️ All 150 questions were drafted with AI help and checked by a native Saudi speaker. The 7–9B models ran in 4-bit on Kaggle's free GPUs. Each question is worth about 0.7 points, so gaps of a few points aren't meaningful.
+## Dataset
 
-## What's in the benchmark
+Each item presents a dialect sentence, optionally highlights a target word or phrase, and asks for its meaning. Distractors are written to be plausible: the literal or MSA reading of the target, or a meaning that fits the context.
 
-Each question gives a dialect sentence and asks what it means, with 4 choices. The wrong choices are designed as traps: the literal or Standard Arabic reading, or a plausible guess.
+| Category | Description | Example | Items |
+|---|---|---|---:|
+| `vocab` | Dialect words and loanwords | «افتح **الدريشة**» → النافذة | 71 |
+| `phrase` | Greetings, thanks and social formulas | «**لا هنت**» → expression of thanks | 30 |
+| `grammar` | Tense, negation, aspect and pronoun markers | «**ب**روح السوق» → future tense | 18 |
+| `idiom` | Proverbs and idiomatic expressions | «اللي ما يعرف الصقر يشويه» | 31 |
 
-| Category | Example | Count |
-|---|---|---|
-| Vocabulary | «افتح **الدريشة**» → النافذة | 71 |
-| Social phrases | «**لا هنت**» → expression of thanks | 30 |
-| Grammar | «**ب**روح السوق» → future tense | 18 |
-| Proverbs | «اللي ما يعرف الصقر يشويه» | 31 |
+Schema of [`data/questions.jsonl`](data/questions.jsonl):
 
-The questions live in [`data/questions.jsonl`](data/questions.jsonl). The answer order is shuffled with a fixed seed, so each letter is correct about a quarter of the time.
+```json
+{
+  "id": "v004",
+  "category": "vocab",
+  "sentence": "أبي أروح البحر",
+  "target": "أبي",
+  "correct": "أريد",
+  "distractors": ["والدي", "أستطيع", "يجب أن"],
+  "status": "reviewed"
+}
+```
 
-## How models are graded
+Load from the Hugging Face Hub:
 
-There's no AI judge and no answer parsing. For each question the model reads the prompt, and we compare the probability it gives to the next token being `A`, `B`, `C` or `D`. The most likely letter is its answer. This is the standard approach used by benchmarks like MMLU: it's cheap, fair across models, and fully reproducible.
+```python
+from datasets import load_dataset
 
-## Models
+ds = load_dataset("DeemAlmuhanna/gulfbench", split="test")
+```
 
-All free and open-weight:
+## Evaluation method
 
-| Model | Why it's included |
-|---|---|
-| ALLaM-7B | Built in Saudi Arabia, Arabic-first |
-| SILMA-9B | Arabic-tuned Gemma 2 |
-| Qwen3-8B, Qwen2.5-7B | Strong multilingual models |
-| Llama-3.1-8B, Gemma-2-9B | Popular general-purpose models |
-| Qwen2.5-0.5B / 1.5B | Small enough to run on a laptop |
+1. The correct answer and its three distractors are shuffled into options A-D. The shuffle is seeded with a hash of the item id, so every model sees the same order and the correct letter is evenly distributed.
+2. The prompt is rendered with the model's chat template (thinking disabled where supported) and ends with an answer cue.
+3. The model's next-token log-probabilities are read for each letter, taking the maximum over the `"A"` and `" A"` token variants.
+4. The highest-scoring letter is the prediction. Ties resolve to the earliest letter.
 
-## Run it yourself
+This follows the log-likelihood approach used by MMLU-style evaluations. It needs no answer parsing or judge model, and results are deterministic.
 
-On a laptop (small models, CPU):
+## Reproducing the results
+
+### Local (CPU, small models)
 
 ```bash
-pip install -e ".[models,report]"
-gulfbench validate                                  # check the question file
-gulfbench run --model random                        # baseline
+pip install -e ".[models,report,dev]"
+
+gulfbench validate                                         # schema and integrity checks
+gulfbench run --model random                               # random baseline
 gulfbench run --model Qwen/Qwen2.5-1.5B-Instruct --device cpu
-gulfbench report                                    # leaderboard + chart
+gulfbench report                                           # writes results/leaderboard.{md,png}
+pytest
 ```
 
-For the 7–9B models, use Kaggle's free GPUs (2× T4). One-time setup: make a Kaggle account, verify your phone number (Kaggle requires it for GPUs), then `kaggle auth login`. After that:
+### Kaggle (GPU, all models)
+
+The 7-9B models need a GPU. The Kaggle runner packages the code as a private dataset and runs every model on Kaggle's free 2x T4 instance. A phone-verified Kaggle account is required for GPU access.
 
 ```bash
-python kaggle/make_kaggle.py --user YOUR_KAGGLE_USERNAME
-kaggle datasets create -p kaggle/build/code -r zip           # upload the code (private)
-kaggle kernels push -p kaggle/build/kernel --accelerator NvidiaTeslaT4
-kaggle kernels status YOUR_KAGGLE_USERNAME/gulfbench-run      # wait for "complete"
-kaggle kernels output YOUR_KAGGLE_USERNAME/gulfbench-run -p .  # downloads results/
+kaggle auth login
+python kaggle/make_kaggle.py --user <kaggle-username>
+
+cd kaggle/build/code && kaggle datasets create -p . -r zip && cd -
+cd kaggle/build/gulfbench-run && kaggle kernels push -p . --accelerator NvidiaTeslaT4 && cd -
+
+kaggle kernels status <kaggle-username>/gulfbench-run
+kaggle kernels output <kaggle-username>/gulfbench-run -p results_kaggle
 ```
 
-The notebook runs every model in 4-bit and deletes each download afterwards, so disk space never runs out. There's also a Google Colab version: [`notebooks/run_on_colab.ipynb`](notebooks/run_on_colab.ipynb).
+Models of 7B and above are loaded in 4-bit, and each model's weights are deleted after scoring to stay within the instance's disk quota. A Google Colab version is available in [`notebooks/run_on_colab.ipynb`](notebooks/run_on_colab.ipynb).
+
+## Repository structure
+
+```
+data/questions.jsonl     benchmark items
+src/gulfbench/
+  data.py                loading, validation, shuffling, prompt formatting
+  scoring.py             evaluation loop and accuracy summaries
+  models.py              Hugging Face scorer and random baseline
+  report.py              leaderboard table and chart
+  cli.py                 command-line interface
+results/                 per-model predictions and leaderboard
+kaggle/make_kaggle.py    Kaggle dataset and notebook builder
+notebooks/               Google Colab runner
+tests/                   unit tests
+```
+
+## Limitations
+
+- The test set is small (150 items), so confidence intervals are wide.
+- Coverage leans toward Saudi usage; other Gulf varieties (Emirati, Kuwaiti, Bahraini, Qatari, Omani) are underrepresented.
+- Items were drafted with model assistance before native-speaker review and tend to be more formulaic than natural speech.
+- Multiple-choice recognition measures understanding of meaning, not the ability to produce natural dialect.
+
+## Citation
+
+```bibtex
+@misc{almuhanna2026gulfbench,
+  title        = {GulfBench: Evaluating Open LLMs on Gulf and Saudi Arabic Dialect},
+  author       = {Almuhanna, Deem},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Deemmuhannah/gulfbench}}
+}
+```
 
 ## License
 
-Code: MIT. Questions: CC BY 4.0.
+Code is released under the [MIT License](LICENSE). The dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
