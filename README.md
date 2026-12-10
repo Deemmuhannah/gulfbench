@@ -98,16 +98,6 @@ kaggle kernels output YOUR_KAGGLE_USERNAME/gulfbench-run -p .  # downloads resul
 
 The notebook runs every model in 4-bit and deletes each download afterwards, so disk space never runs out. There's also a Google Colab version: [`notebooks/run_on_colab.ipynb`](notebooks/run_on_colab.ipynb).
 
-## Roadmap
-
-- [x] Native-speaker review of all 150 questions
-- [x] Grow to 150 questions
-- [ ] Grow to 300 questions, written from real conversations
-- [x] Run the full model line-up (Kaggle, free GPU)
-- [ ] Circular evaluation (shuffle the choices and re-ask) to separate knowledge from letter bias
-- [ ] Publish the dataset on Hugging Face
-- [ ] Add a "explain in your own words" test, to see if models understand beyond multiple choice
-
 ## License
 
 Code: MIT. Questions: CC BY 4.0.
