@@ -29,7 +29,7 @@ Most Arabic benchmarks test Modern Standard Arabic (فصحى), the Arabic of new
 3. **Gulf words that mean something else in Standard Arabic are the hardest.** 7 of 8 models thought «الولد **يعيّي** ياكل» meant *he's tired*, not *he refuses*. 7 of 8 also missed «لا هنت» (thanks) and the future «بـ» in «بروح».
 4. **Newer isn't always better.** Qwen3-8B scored 11 points below the older Qwen2.5-7B.
 5. **Llama-3.1-8B mostly guesses.** It chose "A" on 107 of 150 questions, so its score reflects position bias more than understanding.
-6. **AI-written questions are easier than they look.** The 72 newer questions, drafted to be harder, were actually *easier* for most models (Qwen2.5-7B: 76% on the first 78, 88% on the new 72). Questions written by native speakers from real conversations are the next step.
+6. **AI-written questions are easier than they look.** The 72 newer questions, written to be harder, were actually *easier* for most models (Qwen2.5-7B: 76% on the first 78, 88% on the new 72). Questions written by native speakers from real conversations are the next step.
 
 ### Models fall for "false friends"
 
@@ -43,7 +43,7 @@ Weaker models read dialect words as a similar-looking Standard Arabic word. Qwen
 | «فلان **راعي واجب**» | generous host | a student doing homework |
 | «يا **فشلة**!» | how embarrassing | failing an exam |
 
-> ⚠️ Early version: 150 questions, of which 78 are reviewed by a native speaker and 72 are still drafts. The 7–9B models ran in 4-bit on Kaggle's free GPUs. Each question is worth about 0.7 points, so gaps of a few points aren't meaningful.
+> ℹ️ All 150 questions were drafted with AI help and checked by a native Saudi speaker. The 7–9B models ran in 4-bit on Kaggle's free GPUs. Each question is worth about 0.7 points, so gaps of a few points aren't meaningful.
 
 ## What's in the benchmark
 
@@ -100,7 +100,7 @@ The notebook runs every model in 4-bit and deletes each download afterwards, so 
 
 ## Roadmap
 
-- [ ] Native-speaker review of all questions (currently marked `draft`)
+- [x] Native-speaker review of all 150 questions
 - [x] Grow to 150 questions
 - [ ] Grow to 300 questions, written from real conversations
 - [x] Run the full model line-up (Kaggle, free GPU)
