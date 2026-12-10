@@ -1,0 +1,26 @@
+[project]
+name = "gulfbench"
+version = "0.1.0"
+description = "A benchmark testing how well open LLMs understand Gulf / Saudi Arabic dialect."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+models = ["torch", "transformers>=4.56", "accelerate"]
+report = ["matplotlib"]
+dev = ["pytest"]
+
+[project.scripts]
+gulfbench = "gulfbench.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gulfbench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,17 @@
+# GulfBench leaderboard
+
+![chart](leaderboard.png)
+
+| Rank | Model | Overall | Vocabulary | Social phrases | Grammar | Proverbs |
+|---|---|---|---|---|---|---|
+| 1 | `humain-ai/ALLaM-7B-Instruct-preview` | **96.0%** | 97.2% | 96.7% | 100.0% | 90.3% |
+| 2 | `silma-ai/SILMA-9B-Instruct-v1.0` | **87.3%** | 87.3% | 86.7% | 94.4% | 83.9% |
+| 3 | `unsloth/gemma-2-9b-it` | **86.7%** | 87.3% | 83.3% | 88.9% | 87.1% |
+| 4 | `Qwen/Qwen2.5-7B-Instruct` | **81.3%** | 80.3% | 76.7% | 88.9% | 83.9% |
+| 5 | `Qwen/Qwen3-8B` | **70.0%** | 67.6% | 60.0% | 72.2% | 83.9% |
+| 6 | `Qwen/Qwen2.5-1.5B-Instruct` | **62.7%** | 56.3% | 76.7% | 61.1% | 64.5% |
+| 7 | `unsloth/Llama-3.1-8B-Instruct` | **48.0%** | 46.5% | 33.3% | 66.7% | 54.8% |
+| 8 | `Qwen/Qwen2.5-0.5B-Instruct` | **34.7%** | 29.6% | 40.0% | 38.9% | 38.7% |
+| 9 | `random-baseline` | **32.7%** | 35.2% | 33.3% | 38.9% | 22.6% |
+
+150 questions, 4 choices each. Random guessing scores about 25%.

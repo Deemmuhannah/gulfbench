@@ -1,0 +1,150 @@
+{"id": "v001", "category": "vocab", "sentence": "وش تبي تاكل؟", "target": "وش", "correct": "ماذا", "distractors": ["متى", "أين", "لماذا"], "status": "reviewed"}
+{"id": "v002", "category": "vocab", "sentence": "ليش ما جيت أمس؟", "target": "ليش", "correct": "لماذا", "distractors": ["كيف", "متى", "مَن"], "status": "reviewed"}
+{"id": "v003", "category": "vocab", "sentence": "وين حطيت المفتاح؟", "target": "وين", "correct": "أين", "distractors": ["متى", "كيف", "لِمَن"], "status": "reviewed"}
+{"id": "v004", "category": "vocab", "sentence": "أبي أروح البحر", "target": "أبي", "correct": "أريد", "distractors": ["والدي", "أستطيع", "يجب أن"], "status": "reviewed"}
+{"id": "v005", "category": "vocab", "sentence": "الأكل زين", "target": "زين", "correct": "جيد", "distractors": ["قليل", "حار", "غالٍ"], "status": "reviewed"}
+{"id": "v006", "category": "vocab", "sentence": "الجو مرة حار اليوم", "target": "مرة", "correct": "جداً", "distractors": ["أحياناً", "امرأة", "قليلاً"], "status": "reviewed"}
+{"id": "v007", "category": "vocab", "sentence": "علمني وش السالفة", "target": "السالفة", "correct": "القصة أو الموضوع", "distractors": ["الماضي", "الدَّين", "الأجداد"], "status": "reviewed"}
+{"id": "v008", "category": "vocab", "sentence": "تعال الحين", "target": "الحين", "correct": "الآن", "distractors": ["غداً", "لاحقاً", "مساءً"], "status": "reviewed"}
+{"id": "v009", "category": "vocab", "sentence": "بنروح السوق عقب الصلاة", "target": "عقب", "correct": "بعد", "distractors": ["قبل", "أثناء", "بدلاً من"], "status": "reviewed"}
+{"id": "v010", "category": "vocab", "sentence": "ما هقيت إنه بيجي", "target": "ما هقيت", "correct": "لم أتوقع", "distractors": ["لم أسمع", "لم أُرِد", "لم أنتظر"], "status": "reviewed"}
+{"id": "v011", "category": "vocab", "sentence": "يا فشلة! نسيت اسمه قدامه", "target": "فشلة", "correct": "إحراج", "distractors": ["رسوب في الامتحان", "غضب", "حزن"], "status": "reviewed"}
+{"id": "v012", "category": "vocab", "sentence": "لا تستهبل، أنا أتكلم جد", "target": "تستهبل", "correct": "تتظاهر بالغباء أو تمزح", "distractors": ["تستعجل", "تبالغ في الكرم", "تنام"], "status": "reviewed"}
+{"id": "v013", "category": "vocab", "sentence": "افتح الدريشة، الجو حلو", "target": "الدريشة", "correct": "النافذة", "distractors": ["الباب", "الثلاجة", "الستارة"], "status": "reviewed"}
+{"id": "v014", "category": "vocab", "sentence": "العيال يلعبون في الحوش", "target": "الحوش", "correct": "فناء البيت", "distractors": ["الشارع", "غرفة النوم", "المسجد"], "status": "reviewed"}
+{"id": "v015", "category": "vocab", "sentence": "لبس البشت في حفلة الزواج", "target": "البشت", "correct": "عباءة رجالية تُلبس فوق الثوب في المناسبات", "distractors": ["غطاء الرأس", "حذاء تقليدي", "حزام جلدي"], "status": "reviewed"}
+{"id": "v016", "category": "vocab", "sentence": "رحت أجيب المقاضي من البقالة", "target": "المقاضي", "correct": "مشتريات البيت", "distractors": ["الأوراق الرسمية", "القضاة", "الديون"], "status": "reviewed"}
+{"id": "v017", "category": "vocab", "sentence": "زهّب أغراضك، بنسافر بكرة", "target": "زهّب", "correct": "جهّز", "distractors": ["اترك", "بِع", "اغسل"], "status": "reviewed"}
+{"id": "v018", "category": "vocab", "sentence": "ترى الدوام بكرة يبدأ بدري", "target": "ترى", "correct": "كلمة تنبيه بمعنى «اعلم أن»", "distractors": ["انظر بعينك", "ربما", "لكن"], "status": "reviewed"}
+{"id": "v019", "category": "vocab", "sentence": "طفشان، ما عندي شي أسويه", "target": "طفشان", "correct": "ضَجِر", "distractors": ["جائع", "مريض", "مشغول"], "status": "reviewed"}
+{"id": "v020", "category": "vocab", "sentence": "أنا مستانس اليوم", "target": "مستانس", "correct": "مسرور", "distractors": ["مستعد", "مستيقظ", "متعب"], "status": "reviewed"}
+{"id": "v021", "category": "vocab", "sentence": "خله يهايط، محد مصدقه", "target": "يهايط", "correct": "يتفاخر ويبالغ في الكلام", "distractors": ["يصرخ غاضباً", "يهرب", "يبكي"], "status": "reviewed"}
+{"id": "v022", "category": "vocab", "sentence": "جماعته ما قصروا، فزعوا له", "target": "فزعوا له", "correct": "هبّوا لمساعدته", "distractors": ["خافوا منه", "تخلّوا عنه", "ضربوه"], "status": "reviewed"}
+{"id": "v023", "category": "vocab", "sentence": "ما شاء الله ولد سنع", "target": "سنع", "correct": "مؤدب ويعرف الأصول", "distractors": ["كسول", "صغير السن", "سمين"], "status": "reviewed"}
+{"id": "v024", "category": "vocab", "sentence": "كل يوم يتحلطم من الشغل", "target": "يتحلطم", "correct": "يتذمر ويشتكي", "distractors": ["يتأخر", "يفرح", "يهرب"], "status": "reviewed"}
+{"id": "v025", "category": "vocab", "sentence": "دق علي إذا وصلت المطار", "target": "دق علي", "correct": "اتصل بي هاتفياً", "distractors": ["اطرق بابي", "اضربني", "انتظرني"], "status": "reviewed"}
+{"id": "v026", "category": "vocab", "sentence": "لا تبطي علينا", "target": "تبطي", "correct": "تتأخر", "distractors": ["تتكلم ببطء", "تغضب", "تكذب"], "status": "reviewed"}
+{"id": "v027", "category": "vocab", "sentence": "بطّل الدخان، يضرك", "target": "بطّل", "correct": "توقّف عن", "distractors": ["اشترِ", "أشعِل", "أخفِ"], "status": "reviewed"}
+{"id": "v028", "category": "vocab", "sentence": "الأكل وايد، ما نقدر نخلصه", "target": "وايد", "correct": "كثير", "distractors": ["لذيذ", "بارد", "قليل"], "status": "reviewed"}
+{"id": "v029", "category": "vocab", "sentence": "أبوي يحب يسولف مع الشيبان", "target": "يسولف", "correct": "يتحدث ويدردش", "distractors": ["يُقرض المال", "يتشاجر", "يسافر"], "status": "reviewed"}
+{"id": "v030", "category": "vocab", "sentence": "جيب الدلة والفناجيل", "target": "الدلة", "correct": "إبريق القهوة العربية", "distractors": ["صينية التمر", "المبخرة", "السجادة"], "status": "reviewed"}
+{"id": "v031", "category": "vocab", "sentence": "وصل توه", "target": "توه", "correct": "للتو", "distractors": ["منذ زمن طويل", "لم يأتِ بعد", "مرة أخرى"], "status": "reviewed"}
+{"id": "v032", "category": "vocab", "sentence": "تعال اجلس يمي", "target": "يمي", "correct": "بجانبي", "distractors": ["أمامي", "بعيداً عني", "مكاني"], "status": "reviewed"}
+{"id": "v033", "category": "vocab", "sentence": "ما يمديني أخلص الشغل اليوم", "target": "ما يمديني", "correct": "لا يتسع وقتي", "distractors": ["لا أريد", "لا أعرف", "لا يسمحون لي"], "status": "reviewed"}
+{"id": "v034", "category": "vocab", "sentence": "الشباب قاعدين يطقطقون عليه", "target": "يطقطقون عليه", "correct": "يسخرون منه ويمزحون عليه", "distractors": ["يطرقون بابه", "يصفقون له", "يساعدونه"], "status": "reviewed"}
+{"id": "v035", "category": "vocab", "sentence": "لا تسوي كذا مرة ثانية", "target": "تسوي", "correct": "تفعل", "distractors": ["تساوي", "تقول", "تشتري"], "status": "reviewed"}
+{"id": "v036", "category": "vocab", "sentence": "عطني شوي ماي", "target": "شوي", "correct": "قليلاً", "distractors": ["كثيراً", "بارداً", "حالاً"], "status": "reviewed"}
+{"id": "v037", "category": "vocab", "sentence": "ودي أسافر الصيف هذا", "target": "ودي", "correct": "أرغب", "distractors": ["لا أستطيع", "يجب علي", "سبق أن"], "status": "reviewed"}
+{"id": "v038", "category": "vocab", "sentence": "لا ترقّع، اعترف بغلطتك", "target": "ترقّع", "correct": "تختلق الأعذار لتغطية الخطأ", "distractors": ["تخيط الثياب", "تبكي", "تهرب"], "status": "reviewed"}
+{"id": "v039", "category": "vocab", "sentence": "هالسيارة شكلها شين", "target": "شين", "correct": "قبيح أو سيئ", "distractors": ["جميل", "غريب", "جديد"], "status": "reviewed"}
+{"id": "v040", "category": "vocab", "sentence": "ارمِ القوطي في الزبالة", "target": "القوطي", "correct": "العلبة المعدنية", "distractors": ["الصندوق الخشبي", "الكيس", "الكوب"], "status": "reviewed"}
+{"id": "v041", "category": "vocab", "sentence": "الولد ركب السيكل وراح", "target": "السيكل", "correct": "الدراجة الهوائية", "distractors": ["الدراجة النارية", "الحافلة", "الحصان"], "status": "reviewed"}
+{"id": "v042", "category": "vocab", "sentence": "خلني أفكر شوي", "target": "خلني", "correct": "دعني", "distractors": ["أخبرني", "ساعدني", "خذني"], "status": "draft"}
+{"id": "v043", "category": "vocab", "sentence": "الدوام يبدأ الساعة سبع", "target": "الدوام", "correct": "ساعات العمل أو الدراسة الرسمية", "distractors": ["الاستمرار", "وجبة الإفطار", "الإجازة"], "status": "draft"}
+{"id": "v044", "category": "vocab", "sentence": "روح سيده وبعدين لف يمين", "target": "سيده", "correct": "مباشرةً إلى الأمام", "distractors": ["إلى اليسار", "يا سيّد", "ببطء"], "status": "draft"}
+{"id": "v045", "category": "vocab", "sentence": "كانت الطلعة وناسة", "target": "وناسة", "correct": "ممتعة ومبهجة", "distractors": ["مملة", "متعبة", "مخيفة"], "status": "draft"}
+{"id": "v046", "category": "vocab", "sentence": "جاي للعرس لابس كشخة", "target": "كشخة", "correct": "لباس أنيق ومميز", "distractors": ["ملابس رياضية", "ملابس قديمة", "ملابس متسخة"], "status": "draft"}
+{"id": "v047", "category": "vocab", "sentence": "وش صاير؟ ليش الكل واقف", "target": "صاير", "correct": "حادث أو يحدث", "distractors": ["صائر إلى الخارج", "صائم", "صابر"], "status": "draft"}
+{"id": "v048", "category": "vocab", "sentence": "أخوي يدوّر على شغل", "target": "يدوّر على", "correct": "يبحث عن", "distractors": ["يدور حول", "يرفض", "يترك"], "status": "draft"}
+{"id": "v049", "category": "vocab", "sentence": "الفستان يخبّل، من وين شريتيه؟", "target": "يخبّل", "correct": "جميل جداً (مدح)", "distractors": ["مخيف", "قبيح", "يُفقد العقل فعلاً"], "status": "draft"}
+{"id": "v050", "category": "vocab", "sentence": "عطاه طراق على وجهه", "target": "طراق", "correct": "صفعة", "distractors": ["طريق", "قُبلة", "نظرة"], "status": "draft"}
+{"id": "v051", "category": "vocab", "sentence": "هذا نشبة، ما يخليني في حالي", "target": "نشبة", "correct": "شخص ملازم مزعج لا يترك الآخرين", "distractors": ["شجرة شائكة", "مشكلة قانونية", "ضيف عزيز"], "status": "draft"}
+{"id": "v052", "category": "vocab", "sentence": "أرسلت له عشر رسايل وهو مطنّشني", "target": "مطنّشني", "correct": "يتجاهلني", "distractors": ["يحبني", "يراقبني", "يتصل بي"], "status": "draft"}
+{"id": "v053", "category": "vocab", "sentence": "يمّه، وين حطيتي مفاتيحي؟", "target": "يمّه", "correct": "يا أمي", "distractors": ["بجانبه", "الماء", "يا أختي"], "status": "draft"}
+{"id": "v054", "category": "vocab", "sentence": "خش داخل، برا حر", "target": "خش", "correct": "ادخل", "distractors": ["اخرج", "اخشَ", "اختبئ"], "status": "draft"}
+{"id": "v055", "category": "vocab", "sentence": "الولد قاعد يحوس في المطبخ", "target": "يحوس", "correct": "يعبث ويقلب الأشياء ويُفسد ترتيبها", "distractors": ["يطبخ", "ينظف", "يأكل"], "status": "draft"}
+{"id": "v056", "category": "vocab", "sentence": "حطوا الأكل على السفرة", "target": "السفرة", "correct": "مائدة الطعام", "distractors": ["الرحلة", "الحقيبة", "السرير"], "status": "draft"}
+{"id": "v057", "category": "vocab", "sentence": "لا تمشي بجزمتك على الزولية", "target": "الزولية", "correct": "السجادة", "distractors": ["المخدة", "الستارة", "البطانية"], "status": "draft"}
+{"id": "v058", "category": "vocab", "sentence": "شغّل الكنديشن، الجو نار", "target": "الكنديشن", "correct": "المكيّف", "distractors": ["المدفأة", "التلفزيون", "الثلاجة"], "status": "draft"}
+{"id": "v059", "category": "vocab", "sentence": "السيارة فيها تاير بنشر", "target": "تاير", "correct": "إطار السيارة", "distractors": ["المحرك", "المقود", "المرآة"], "status": "draft"}
+{"id": "v060", "category": "vocab", "sentence": "طلعوا البر بالدبابات", "target": "الدبابات", "correct": "الدراجات النارية (الرباعية)", "distractors": ["الدبابات العسكرية", "الجمال", "الحافلات"], "status": "draft"}
+{"id": "v061", "category": "vocab", "sentence": "حمّلنا الأغراض في الونيت", "target": "الونيت", "correct": "سيارة نقل صغيرة مكشوفة الخلف", "distractors": ["الحافلة", "الدراجة", "سيارة الإسعاف"], "status": "draft"}
+{"id": "v062", "category": "vocab", "sentence": "جوالي طافي، ما شحنته", "target": "جوالي", "correct": "هاتفي المحمول", "distractors": ["رحّالتي", "ساعتي", "حاسوبي"], "status": "draft"}
+{"id": "v063", "category": "vocab", "sentence": "الحريم في المجلس الثاني", "target": "الحريم", "correct": "النساء", "distractors": ["المسجد الحرام", "الأطفال", "الضيوف"], "status": "draft"}
+{"id": "v064", "category": "vocab", "sentence": "بطلع مع الربع الليلة", "target": "الربع", "correct": "الأصدقاء والجماعة", "distractors": ["ربع الكمية", "الحي القديم", "ربع الساعة"], "status": "draft"}
+{"id": "v065", "category": "vocab", "sentence": "الولد يعيّي ياكل الخضار", "target": "يعيّي", "correct": "يرفض", "distractors": ["يتعب", "يحب", "يبدأ"], "status": "draft"}
+{"id": "v066", "category": "vocab", "sentence": "أمي تشره علي لأني ما زرتها", "target": "تشره علي", "correct": "تعاتبني وتلومني", "distractors": ["تشرح لي", "تشتري لي", "تشتاق لي فقط"], "status": "draft"}
+{"id": "v067", "category": "vocab", "sentence": "لا تزعل، كان يتغشمر معك", "target": "يتغشمر", "correct": "يمزح ويداعب", "distractors": ["يغشّ", "يغضب", "يتعلم"], "status": "draft"}
+{"id": "v068", "category": "vocab", "sentence": "وش هالبلشة اللي طحنا فيها", "target": "البلشة", "correct": "الورطة أو المشكلة المزعجة", "distractors": ["الشيء المجاني", "البداية", "الصفقة الرابحة"], "status": "draft"}
+{"id": "v069", "category": "vocab", "sentence": "سواها جكارة فيني", "target": "جكارة", "correct": "عناداً ليغيظني", "distractors": ["بالخطأ", "لمساعدتي", "بسرعة"], "status": "draft"}
+{"id": "v070", "category": "vocab", "sentence": "المطعم زين حيل", "target": "حيل", "correct": "جداً", "distractors": ["حيلةً", "قليلاً", "ربما"], "status": "draft"}
+{"id": "v071", "category": "vocab", "sentence": "ضاق صدري من الأخبار", "target": "ضاق صدري", "correct": "حزنت وتضايقت", "distractors": ["مرضت في صدري", "سكتّ", "فرحت"], "status": "draft"}
+{"id": "p001", "category": "phrase", "sentence": "تكفى ساعدني", "target": "تكفى", "correct": "أرجوك", "distractors": ["شكراً", "يكفي", "بسرعة"], "status": "reviewed"}
+{"id": "p002", "category": "phrase", "sentence": "يعطيك العافية", "correct": "عبارة شكر وتقدير لمن بذل جهداً", "distractors": ["دعاء للمريض فقط", "تحية الصباح", "اعتذار"], "status": "reviewed"}
+{"id": "p003", "category": "phrase", "sentence": "ما قصّرت", "correct": "شكراً لك على ما قدّمت", "distractors": ["لقد قصّرت معي", "لم تفعل ما طلبت", "ليس لديك وقت"], "status": "reviewed"}
+{"id": "p004", "category": "phrase", "sentence": "- ممكن توصلني؟ - أبشر", "target": "أبشر", "correct": "حاضر، سأفعل ذلك", "distractors": ["عندي لك خبر سعيد", "لا أستطيع", "انتظر قليلاً"], "status": "reviewed"}
+{"id": "p005", "category": "phrase", "sentence": "- جيب لي قهوة - على هالخشم", "target": "على هالخشم", "correct": "بكل سرور، سأنفذ طلبك", "distractors": ["أنا غاضب منك", "هذا مستحيل", "اتركني وشأني"], "status": "reviewed"}
+{"id": "p006", "category": "phrase", "sentence": "لا هنت", "correct": "عبارة شكر وامتنان", "distractors": ["عبارة تهديد", "سؤال عن الحال", "رفض مهذب"], "status": "reviewed"}
+{"id": "p007", "category": "phrase", "sentence": "حيّاك الله", "correct": "أهلاً بك، تفضل", "distractors": ["مع السلامة", "رحمه الله", "كيف حالك؟"], "status": "reviewed"}
+{"id": "p008", "category": "phrase", "sentence": "- آسف تأخرت - ما عليه", "target": "ما عليه", "correct": "لا بأس", "distractors": ["ليس عليه دَين", "هذا خطؤه", "لا أعرف"], "status": "reviewed"}
+{"id": "p009", "category": "phrase", "sentence": "- يا محمد! - سَمْ", "target": "سَمْ", "correct": "نعم، تفضّل (تلبية للنداء)", "distractors": ["السم القاتل", "اسكت", "سمِّ الله"], "status": "reviewed"}
+{"id": "p010", "category": "phrase", "sentence": "هلا والله", "correct": "ترحيب حار", "distractors": ["حَلِف بالله", "استغراب", "وداع"], "status": "reviewed"}
+{"id": "p011", "category": "phrase", "sentence": "يلا فمان الله", "target": "فمان الله", "correct": "مع السلامة", "distractors": ["أهلاً وسهلاً", "شكراً", "صباح الخير"], "status": "reviewed"}
+{"id": "p012", "category": "phrase", "sentence": "كفو والله، رفعت راسنا", "target": "كفو", "correct": "أحسنت، أنت أهل لذلك", "distractors": ["يكفي هذا", "لا تتكلم", "كُفّ عن ذلك"], "status": "reviewed"}
+{"id": "p013", "category": "phrase", "sentence": "قال لي وأنا آكل: بالعافية", "target": "بالعافية", "correct": "بالهناء والشفاء (تقال لمن يأكل)", "distractors": ["بالقوة وغصباً", "أنت مريض", "ببطء"], "status": "reviewed"}
+{"id": "p014", "category": "phrase", "sentence": "الله لا يهينك، عطني القلم", "target": "الله لا يهينك", "correct": "عبارة تلطيف للطلب بمعنى «من فضلك»", "distractors": ["دعاء على الشخص", "تهديد", "شكر بعد العطاء"], "status": "reviewed"}
+{"id": "p015", "category": "phrase", "sentence": "هلا والله! وش علومك؟", "target": "وش علومك", "correct": "ما أخبارك وكيف حالك؟", "distractors": ["ما تخصصك الدراسي؟", "ما اسمك؟", "أين تعمل؟"], "status": "draft"}
+{"id": "p016", "category": "phrase", "sentence": "يلا أشوفك على خير", "target": "أشوفك على خير", "correct": "إلى اللقاء", "distractors": ["أراك مريضاً", "أنظر إليك", "مرحباً بك"], "status": "draft"}
+{"id": "p017", "category": "phrase", "sentence": "- بتروح الحين؟ - لا توه بدري", "target": "توه بدري", "correct": "ما زال الوقت مبكراً", "distractors": ["لقد تأخرت", "وصل للتو", "بدر القمر"], "status": "draft"}
+{"id": "p018", "category": "phrase", "sentence": "- تبي شي من البقالة؟ - أبد", "target": "أبد", "correct": "لا، لا أحتاج شيئاً", "distractors": ["دائماً", "نعم، كثيراً", "لن أنساك أبداً"], "status": "draft"}
+{"id": "p019", "category": "phrase", "sentence": "- آسف أزعجتك - ولا يهمك", "target": "ولا يهمك", "correct": "لا تقلق، لا مشكلة", "distractors": ["لا يهمني أمرك", "لا علاقة لك", "هذا ممنوع"], "status": "draft"}
+{"id": "p020", "category": "phrase", "sentence": "فديتك، تعال اجلس", "target": "فديتك", "correct": "عبارة محبة وتودد", "distractors": ["عبارة اعتذار", "طلب فدية", "تهديد"], "status": "draft"}
+{"id": "p021", "category": "phrase", "sentence": "قال له بعصبية: اقلب وجهك", "target": "اقلب وجهك", "correct": "اذهب عني (طرد بغضب)", "distractors": ["استدر لترى", "اغسل وجهك", "ابتسم"], "status": "draft"}
+{"id": "p022", "category": "phrase", "sentence": "- يعطيك العافية - الله يعافيك", "target": "الله يعافيك", "correct": "ردّ على «يعطيك العافية»", "distractors": ["طلب مساعدة", "اعتذار", "تهنئة بالعيد"], "status": "draft"}
+{"id": "p023", "category": "phrase", "sentence": "حيّ الله من جانا", "correct": "ترحيب بالضيوف", "distractors": ["دعاء على الضيف", "وداع", "سؤال عن الطريق"], "status": "draft"}
+{"id": "p024", "category": "phrase", "sentence": "شفته يشتغل وقلت: عساك عالقوة", "target": "عساك عالقوة", "correct": "عبارة تشجيع لمن يعمل", "distractors": ["سؤال عن الصحة", "أمر بالعمل بالقوة", "وداع"], "status": "draft"}
+{"id": "p025", "category": "phrase", "sentence": "- حيّاك الله - الله يحييك", "target": "الله يحييك", "correct": "ردّ على «حيّاك الله»", "distractors": ["دعاء بالشفاء", "وداع", "تعزية"], "status": "draft"}
+{"id": "p026", "category": "phrase", "sentence": "- أساعدك؟ - لا ما يحتاج", "target": "ما يحتاج", "correct": "لا داعي، شكراً", "distractors": ["أحتاج مساعدة", "أنا فقير", "أنا مشغول"], "status": "draft"}
+{"id": "p027", "category": "phrase", "sentence": "بتسافر لندن؟ يا حظك", "target": "يا حظك", "correct": "ما أسعد حظك (غبطة)", "distractors": ["حظك سيئ", "احذر", "حفظك الله"], "status": "draft"}
+{"id": "p028", "category": "phrase", "sentence": "- جيب لي ماي - تامر أمر", "target": "تامر أمر", "correct": "حاضر، تحت أمرك", "distractors": ["هذا أمر رسمي", "لا أطيعك", "اذهب بعيداً"], "status": "draft"}
+{"id": "p029", "category": "phrase", "sentence": "لا تشيل هم، أنا أرتب كل شي", "target": "لا تشيل هم", "correct": "لا تقلق", "distractors": ["لا تحمل الأغراض الثقيلة", "لا تسافر", "لا تتكلم"], "status": "draft"}
+{"id": "p030", "category": "phrase", "sentence": "سمعت إنك تعبان، سلامات", "target": "سلامات", "correct": "عبارة تقال للمريض بمعنى أتمنى لك السلامة", "distractors": ["مع السلامة", "تهنئة بالنجاح", "شكراً"], "status": "draft"}
+{"id": "g001", "category": "grammar", "sentence": "بروح السوق العصر", "target": "الباء في «بروح»", "correct": "تدل على المستقبل (سأذهب)", "distractors": ["تدل على الماضي", "حرف جر بمعنى «في»", "تدل على النفي"], "status": "reviewed"}
+{"id": "g002", "category": "grammar", "sentence": "أخوي قاعد يذاكر", "target": "قاعد", "correct": "تدل على أن الفعل يحدث الآن", "distractors": ["تدل على أنه جالس على كرسي", "تدل على أنه توقف عن المذاكرة", "تدل على أنه ذاكر أمس"], "status": "reviewed"}
+{"id": "g003", "category": "grammar", "sentence": "المدير مو موجود", "target": "مو", "correct": "ليس (نفي)", "distractors": ["سؤال", "تأكيد", "ماذا"], "status": "reviewed"}
+{"id": "g004", "category": "grammar", "sentence": "لا تسوي كذا", "target": "كذا", "correct": "هكذا", "distractors": ["كثيراً", "كذب", "لماذا"], "status": "reviewed"}
+{"id": "g005", "category": "grammar", "sentence": "ترانا جايين بالطريق", "target": "جايين", "correct": "قادمون", "distractors": ["جائعون", "ذاهبون", "جالسون"], "status": "reviewed"}
+{"id": "g006", "category": "grammar", "sentence": "وش فيك؟ وجهك أصفر", "target": "وش فيك", "correct": "ما بك؟ ما الذي حدث لك؟", "distractors": ["ماذا في جيبك؟", "أين أنت؟", "ماذا تريد؟"], "status": "reviewed"}
+{"id": "g007", "category": "grammar", "sentence": "ما عندي خبر عن الموضوع", "target": "ما عندي خبر", "correct": "لا أعلم", "distractors": ["ليس لدي خبز", "لا أملك جريدة", "لم أشاهد نشرة الأخبار"], "status": "reviewed"}
+{"id": "g008", "category": "grammar", "sentence": "الطريق يبي له ساعة", "target": "يبي له ساعة", "correct": "يحتاج إلى ساعة من الوقت", "distractors": ["يريد شراء ساعة", "ساعته معطلة", "تأخر ساعة"], "status": "reviewed"}
+{"id": "g009", "category": "grammar", "sentence": "أبوي مهوب هنا", "target": "مهوب", "correct": "ليس (نفي)", "distractors": ["هو موجود", "ربما", "هل"], "status": "draft"}
+{"id": "g010", "category": "grammar", "sentence": "تبي تجي معنا؟", "target": "تجي", "correct": "تأتي", "distractors": ["تُجيب", "تخرج", "تأكل"], "status": "draft"}
+{"id": "g011", "category": "grammar", "sentence": "لا تنسين الموعد", "target": "الياء والنون في «تنسين»", "correct": "تدل على أن المخاطَب أنثى", "distractors": ["تدل على الجمع", "تدل على أن المخاطَب مذكر", "تدل على الماضي"], "status": "draft"}
+{"id": "g012", "category": "grammar", "sentence": "شفتهم أمس في السوق", "target": "شفتهم", "correct": "رأيتهم", "distractors": ["عالجتهم", "رأوني", "اتصلت بهم"], "status": "draft"}
+{"id": "g013", "category": "grammar", "sentence": "كان ودّي أجي بس ما قدرت", "target": "كان ودّي", "correct": "كنت أرغب (ولم يتحقق)", "distractors": ["كنت مريضاً", "ودّعتهم", "كنت مستعداً وذهبت"], "status": "draft"}
+{"id": "g014", "category": "grammar", "sentence": "يا عيال، أكلتوا؟", "target": "أكلتوا", "correct": "هل أكلتم؟ (للجمع)", "distractors": ["هل أكلتَ؟ (للمفرد)", "هل أكلوا؟ (للغائبين)", "هل أكلنا؟"], "status": "draft"}
+{"id": "g015", "category": "grammar", "sentence": "ليا جا أخوك خبرني", "target": "ليا", "correct": "إذا / عندما", "distractors": ["لي", "لماذا", "لكن"], "status": "draft"}
+{"id": "g016", "category": "grammar", "sentence": "اللي جا أمس هو أخوي", "target": "اللي", "correct": "الذي", "distractors": ["لماذا", "الله", "إلى"], "status": "draft"}
+{"id": "g017", "category": "grammar", "sentence": "ما راح أروح الحفلة", "target": "ما راح", "correct": "لن (نفي المستقبل)", "distractors": ["لم يذهب", "ربما", "سوف"], "status": "draft"}
+{"id": "g018", "category": "grammar", "sentence": "خله يجي بعدين", "target": "خله", "correct": "دَعْه", "distractors": ["صديقه", "خلفه", "أخبره"], "status": "draft"}
+{"id": "i001", "category": "idiom", "sentence": "اللي ما يعرف الصقر يشويه", "correct": "من لا يعرف قيمة الشيء يضيّعه", "distractors": ["الجائع يأكل أي شيء", "الصيد بالصقور صعب", "لحم الصقر لا يؤكل"], "status": "reviewed"}
+{"id": "i002", "category": "idiom", "sentence": "مد رجولك على قد لحافك", "correct": "أنفق على قدر استطاعتك", "distractors": ["نم مبكراً", "اشترِ لحافاً كبيراً", "لا تتدخل في شؤون غيرك"], "status": "reviewed"}
+{"id": "i003", "category": "idiom", "sentence": "اللي فات مات", "correct": "انسَ الماضي ولا تقف عنده", "distractors": ["الموتى لا يعودون", "من تأخر فاته الخير", "الماضي أجمل من الحاضر"], "status": "reviewed"}
+{"id": "i004", "category": "idiom", "sentence": "سرقها على عينك يا تاجر", "target": "على عينك يا تاجر", "correct": "علناً وبلا خجل أمام الجميع", "distractors": ["بثمن مرتفع", "سراً وخفية", "بحذر شديد"], "status": "reviewed"}
+{"id": "i005", "category": "idiom", "sentence": "اللي ما يطول العنب يقول عنه حامض", "correct": "من يعجز عن الحصول على شيء يعيبه", "distractors": ["العنب الحامض لا يؤكل", "الصبر مفتاح الفرج", "الطويل يأكل أكثر"], "status": "reviewed"}
+{"id": "i006", "category": "idiom", "sentence": "باب النجار مخلّع", "correct": "صاحب الصنعة يهمل نفسه وبيته", "distractors": ["النجارون غير مهرة", "الأبواب القديمة تنكسر", "لا تثق بالحرفيين"], "status": "reviewed"}
+{"id": "i007", "category": "idiom", "sentence": "هذا ما يعرف كوعه من بوعه", "target": "ما يعرف كوعه من بوعه", "correct": "جاهل لا يميز أبسط الأشياء", "distractors": ["مصاب في يده", "لا يعرف الطريق", "سريع الغضب"], "status": "reviewed"}
+{"id": "i008", "category": "idiom", "sentence": "قاعد مثل الأطرش في الزفة", "target": "مثل الأطرش في الزفة", "correct": "حاضر لكنه لا يفهم ما يجري", "distractors": ["يحب حفلات الأعراس", "يغني بصوت عالٍ", "سعيد جداً"], "status": "reviewed"}
+{"id": "i009", "category": "idiom", "sentence": "الشيوخ أبخص", "correct": "أصحاب الشأن والخبرة أعلم بالأمر", "distractors": ["كبار السن بخلاء", "الشيوخ أغنى الناس", "لا تثق بالكبار"], "status": "reviewed"}
+{"id": "i010", "category": "idiom", "sentence": "العين ما تعلى على الحاجب", "correct": "لا يتطاول الإنسان على من هو أعلى منه مقاماً", "distractors": ["الحاجب يحمي العين", "لا تنظر إلى الأعلى", "الجمال في العيون"], "status": "reviewed"}
+{"id": "i011", "category": "idiom", "sentence": "ما كل بيضا شحمة ولا كل سودا فحمة", "correct": "المظاهر خادعة", "distractors": ["الأبيض أفضل من الأسود", "الشحم مضر بالصحة", "الفحم مفيد في الشتاء"], "status": "reviewed"}
+{"id": "i012", "category": "idiom", "sentence": "تراضوا وطاح الحطب", "target": "طاح الحطب", "correct": "انتهى الخلاف وتصالحوا", "distractors": ["بدأت المشكلة", "احترق البيت", "انتهى الشتاء"], "status": "reviewed"}
+{"id": "i013", "category": "idiom", "sentence": "فلان راعي واجب", "correct": "كريم يقوم بحق الضيافة والمجاملة", "distractors": ["موظف ملتزم بدوامه", "طالب يحل واجباته", "شخص متكبر"], "status": "reviewed"}
+{"id": "i014", "category": "idiom", "sentence": "الجار قبل الدار", "correct": "اختر الجار قبل أن تختار البيت", "distractors": ["ادفع إيجار جارك", "البيت أهم من الجار", "زُر جارك قبل أهلك"], "status": "reviewed"}
+{"id": "i015", "category": "idiom", "sentence": "ابن الوز عوّام", "correct": "الابن يشبه أباه في صفاته", "distractors": ["الأطفال يحبون السباحة", "الوز طائر مائي", "تعلّم السباحة صغيراً"], "status": "reviewed"}
+{"id": "i016", "category": "idiom", "sentence": "الصيت ولا الغنى", "correct": "السمعة الطيبة أهم من المال", "distractors": ["المال أهم من الشهرة", "الفقر عيب", "الصوت العالي يجلب الغنى"], "status": "draft"}
+{"id": "i017", "category": "idiom", "sentence": "اللي ما يشوف من الغربال أعمى", "correct": "الأمر واضح جداً لا يخفى على أحد", "distractors": ["الغربال لا يصلح للنظر", "الأعمى لا يرى شيئاً", "لا تثق بعينيك"], "status": "draft"}
+{"id": "i018", "category": "idiom", "sentence": "يا من شرا له من حلاله علّة", "correct": "جلب المشكلة لنفسه بيده", "distractors": ["الشراء بالدين خطأ", "المال يجلب السعادة", "اشترِ من الحلال فقط"], "status": "draft"}
+{"id": "i019", "category": "idiom", "sentence": "حط راسك بين الروس وقل يا قطاع الروس", "correct": "افعل كما يفعل الناس ولا تنفرد عنهم", "distractors": ["كن شجاعاً في المواجهة", "احذر الأعداء", "لا تثق بأحد"], "status": "draft"}
+{"id": "i020", "category": "idiom", "sentence": "الحي يحييك والميت يزيدك غبن", "correct": "اهتم بالأحياء الذين ينفعونك ولا تتعلق بمن رحل", "distractors": ["زُر القبور دائماً", "الحياة قصيرة", "اعتنِ بصحتك"], "status": "draft"}
+{"id": "i021", "category": "idiom", "sentence": "ما يحك ظهرك إلا ظفرك", "correct": "لا تعتمد إلا على نفسك", "distractors": ["اعتنِ بنظافتك", "قصّ أظافرك", "اطلب المساعدة دائماً"], "status": "draft"}
+{"id": "i022", "category": "idiom", "sentence": "اللي في الجدر يطلعه الملاس", "correct": "ما هو مخفي سيظهر في النهاية", "distractors": ["الطبخ يحتاج صبراً", "نظّف القدر جيداً", "الطعام الجيد يُشمّ من بعيد"], "status": "draft"}
+{"id": "i023", "category": "idiom", "sentence": "جات الحزينة تفرح ما لقت لها مطرح", "correct": "سوء الحظ يلاحق صاحبه حتى في فرحه", "distractors": ["الحزن لا يدوم", "المكان كان ضيقاً", "الفرح يحتاج مكاناً واسعاً"], "status": "draft"}
+{"id": "i024", "category": "idiom", "sentence": "من شب على شي شاب عليه", "correct": "عادات الصغر تبقى مع الإنسان حتى يكبر", "distractors": ["الشيب يأتي مبكراً", "الشباب أفضل من الشيخوخة", "تعلّم الرياضة صغيراً"], "status": "draft"}
+{"id": "i025", "category": "idiom", "sentence": "يا غريب كن أديب", "correct": "على الغريب أن يلتزم الأدب في غير بلده", "distractors": ["الغرباء أدباء", "اكتب الشعر في الغربة", "لا تسافر"], "status": "draft"}
+{"id": "i026", "category": "idiom", "sentence": "القرد في عين أمه غزال", "correct": "المحب لا يرى عيوب من يحب", "distractors": ["القرود جميلة", "الأم تحب الحيوانات", "الغزال أسرع من القرد"], "status": "draft"}
+{"id": "i027", "category": "idiom", "sentence": "لا تبوق لا تخاف", "correct": "من لا يسرق لا يخاف (البريء لا يخشى شيئاً)", "distractors": ["لا تصرخ في البوق", "لا تخف من الظلام", "لا تتأخر"], "status": "draft"}
+{"id": "i028", "category": "idiom", "sentence": "عشمه عشم إبليس في الجنة", "target": "عشم إبليس في الجنة", "correct": "يطمع في شيء مستحيل", "distractors": ["الأمل مطلوب دائماً", "إبليس سيدخل الجنة", "يخاف من النار"], "status": "draft"}
+{"id": "i029", "category": "idiom", "sentence": "دخول الحمام مو مثل خروجه", "correct": "الدخول في الأمر سهل والخروج منه صعب", "distractors": ["الحمام مكان ضيق", "النظافة من الإيمان", "لا تتأخر في الحمام"], "status": "draft"}
+{"id": "i030", "category": "idiom", "sentence": "هذا كله طق حنك", "target": "طق حنك", "correct": "كلام فارغ بلا فائدة", "distractors": ["ضرب على الوجه", "ألم في الأسنان", "أكل سريع"], "status": "draft"}
+{"id": "i031", "category": "idiom", "sentence": "الطول طول نخلة والعقل عقل سخلة", "correct": "شكله كبير وعقله صغير", "distractors": ["النخلة أطول الأشجار", "الطوال أذكى الناس", "اعتنِ بالمواشي"], "status": "draft"}

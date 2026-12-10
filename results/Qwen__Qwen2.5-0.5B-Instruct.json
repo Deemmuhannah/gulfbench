@@ -1,0 +1,1965 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "summary": {
+  "n": 150,
+  "accuracy": 0.3466666666666667,
+  "by_category": {
+   "grammar": 0.3888888888888889,
+   "idiom": 0.3870967741935484,
+   "phrase": 0.4,
+   "vocab": 0.29577464788732394
+  }
+ },
+ "records": [
+  {
+   "id": "v001",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.9022,
+    "B": -0.4178,
+    "C": -3.8865,
+    "D": -2.4022
+   }
+  },
+  {
+   "id": "v002",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.4758,
+    "B": -0.6789,
+    "C": -3.2727,
+    "D": -1.9445
+   }
+  },
+  {
+   "id": "v003",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.8019,
+    "B": -1.2863,
+    "C": -3.6769,
+    "D": -2.5363
+   }
+  },
+  {
+   "id": "v004",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.7931,
+    "B": -0.9181,
+    "C": -3.8244,
+    "D": -2.8087
+   }
+  },
+  {
+   "id": "v005",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.8535,
+    "B": -1.3379,
+    "C": -3.4004,
+    "D": -2.041
+   }
+  },
+  {
+   "id": "v006",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.0062,
+    "B": -0.8812,
+    "C": -4.0219,
+    "D": -2.5375
+   }
+  },
+  {
+   "id": "v007",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.8732,
+    "B": -0.4514,
+    "C": -4.6857,
+    "D": -3.0295
+   }
+  },
+  {
+   "id": "v008",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.7563,
+    "B": -1.4438,
+    "C": -3.5532,
+    "D": -2.2094
+   }
+  },
+  {
+   "id": "v009",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7283,
+    "B": -2.0252,
+    "C": -3.2283,
+    "D": -1.6033
+   }
+  },
+  {
+   "id": "v010",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.9304,
+    "B": -1.5085,
+    "C": -2.446,
+    "D": -1.7116
+   }
+  },
+  {
+   "id": "v011",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.4278,
+    "B": -1.0372,
+    "C": -2.8497,
+    "D": -1.756
+   }
+  },
+  {
+   "id": "v012",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.5635,
+    "B": -1.7823,
+    "C": -3.4385,
+    "D": -1.9854
+   }
+  },
+  {
+   "id": "v013",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.9586,
+    "B": -1.5211,
+    "C": -3.1618,
+    "D": -1.9118
+   }
+  },
+  {
+   "id": "v014",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.0117,
+    "B": -1.1523,
+    "C": -3.3554,
+    "D": -2.4804
+   }
+  },
+  {
+   "id": "v015",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2233,
+    "B": -1.5514,
+    "C": -1.7545,
+    "D": -2.2077
+   }
+  },
+  {
+   "id": "v016",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.4689,
+    "B": -1.672,
+    "C": -3.8595,
+    "D": -2.4845
+   }
+  },
+  {
+   "id": "v017",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.1689,
+    "B": -0.9501,
+    "C": -2.747,
+    "D": -2.2001
+   }
+  },
+  {
+   "id": "v018",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7054,
+    "B": -1.4241,
+    "C": -2.3616,
+    "D": -2.7991
+   }
+  },
+  {
+   "id": "v019",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.8263,
+    "B": -1.2638,
+    "C": -3.3732,
+    "D": -2.4357
+   }
+  },
+  {
+   "id": "v020",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.1714,
+    "B": -1.0308,
+    "C": -3.4527,
+    "D": -1.9527
+   }
+  },
+  {
+   "id": "v021",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.9773,
+    "B": -1.4773,
+    "C": -2.2117,
+    "D": -1.8523
+   }
+  },
+  {
+   "id": "v022",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.6088,
+    "B": -0.7182,
+    "C": -2.5932,
+    "D": -2.0307
+   }
+  },
+  {
+   "id": "v023",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -1.0703,
+    "B": -1.0859,
+    "C": -3.5859,
+    "D": -2.3203
+   }
+  },
+  {
+   "id": "v024",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.8005,
+    "B": -1.2849,
+    "C": -3.3162,
+    "D": -2.238
+   }
+  },
+  {
+   "id": "v025",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.8593,
+    "B": -1.0937,
+    "C": -3.2812,
+    "D": -2.2812
+   }
+  },
+  {
+   "id": "v026",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -1.2351,
+    "B": -1.4695,
+    "C": -3.1257,
+    "D": -1.3914
+   }
+  },
+  {
+   "id": "v027",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.6629,
+    "B": -1.3816,
+    "C": -3.4754,
+    "D": -2.616
+   }
+  },
+  {
+   "id": "v028",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -1.0897,
+    "B": -1.1053,
+    "C": -3.4178,
+    "D": -2.0897
+   }
+  },
+  {
+   "id": "v029",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "D",
+   "correct": true,
+   "scores": {
+    "A": -1.4766,
+    "B": -1.4453,
+    "C": -2.086,
+    "D": -1.1641
+   }
+  },
+  {
+   "id": "v030",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.7377,
+    "B": -1.4877,
+    "C": -4.1283,
+    "D": -2.0971
+   }
+  },
+  {
+   "id": "v031",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.0516,
+    "B": -1.4266,
+    "C": -2.2547,
+    "D": -2.1454
+   }
+  },
+  {
+   "id": "v032",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.8474,
+    "B": -1.2224,
+    "C": -3.4412,
+    "D": -2.3162
+   }
+  },
+  {
+   "id": "v033",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.6591,
+    "B": -0.4091,
+    "C": -3.4091,
+    "D": -2.5966
+   }
+  },
+  {
+   "id": "v034",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.843,
+    "B": -2.343,
+    "C": -1.843,
+    "D": -1.0305
+   }
+  },
+  {
+   "id": "v035",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.9065,
+    "B": -1.3596,
+    "C": -2.6877,
+    "D": -2.2815
+   }
+  },
+  {
+   "id": "v036",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.7459,
+    "B": -1.6834,
+    "C": -3.6365,
+    "D": -2.1365
+   }
+  },
+  {
+   "id": "v037",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7027,
+    "B": -1.1246,
+    "C": -3.8277,
+    "D": -2.7183
+   }
+  },
+  {
+   "id": "v038",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.6151,
+    "B": -0.6151,
+    "C": -2.9589,
+    "D": -2.4432
+   }
+  },
+  {
+   "id": "v039",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.4207,
+    "B": -0.8113,
+    "C": -3.2644,
+    "D": -2.0926
+   }
+  },
+  {
+   "id": "v040",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.9881,
+    "B": -0.9881,
+    "C": -3.8787,
+    "D": -2.7381
+   }
+  },
+  {
+   "id": "v041",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.9529,
+    "B": -0.9216,
+    "C": -3.656,
+    "D": -2.5935
+   }
+  },
+  {
+   "id": "v042",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.1525,
+    "B": -0.965,
+    "C": -2.465,
+    "D": -2.465
+   }
+  },
+  {
+   "id": "v043",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "D",
+   "correct": true,
+   "scores": {
+    "A": -1.6734,
+    "B": -1.5953,
+    "C": -3.1422,
+    "D": -0.8297
+   }
+  },
+  {
+   "id": "v044",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.4256,
+    "B": -1.7225,
+    "C": -3.0506,
+    "D": -0.9569
+   }
+  },
+  {
+   "id": "v045",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.6603,
+    "B": -1.4259,
+    "C": -3.7697,
+    "D": -2.5353
+   }
+  },
+  {
+   "id": "v046",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.8957,
+    "B": -1.2395,
+    "C": -2.9426,
+    "D": -2.302
+   }
+  },
+  {
+   "id": "v047",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -1.6683,
+    "B": -1.5745,
+    "C": -2.4183,
+    "D": -1.2777
+   }
+  },
+  {
+   "id": "v048",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.6501,
+    "B": -0.6814,
+    "C": -3.4001,
+    "D": -1.9783
+   }
+  },
+  {
+   "id": "v049",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.2608,
+    "B": -0.839,
+    "C": -3.3546,
+    "D": -2.1358
+   }
+  },
+  {
+   "id": "v050",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -1.3587,
+    "B": -1.3743,
+    "C": -3.2806,
+    "D": -1.3743
+   }
+  },
+  {
+   "id": "v051",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.4925,
+    "B": -0.6488,
+    "C": -3.2113,
+    "D": -2.3831
+   }
+  },
+  {
+   "id": "v052",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.4651,
+    "B": -0.5589,
+    "C": -3.7933,
+    "D": -2.3401
+   }
+  },
+  {
+   "id": "v053",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.7682,
+    "B": -1.1588,
+    "C": -3.8776,
+    "D": -2.4401
+   }
+  },
+  {
+   "id": "v054",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.7111,
+    "B": -1.6798,
+    "C": -3.7892,
+    "D": -1.8517
+   }
+  },
+  {
+   "id": "v055",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.6137,
+    "B": -0.4731,
+    "C": -3.7856,
+    "D": -2.7543
+   }
+  },
+  {
+   "id": "v056",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.6967,
+    "B": -0.8061,
+    "C": -2.7592,
+    "D": -2.5092
+   }
+  },
+  {
+   "id": "v057",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2856,
+    "B": -1.0668,
+    "C": -3.5668,
+    "D": -2.2856
+   }
+  },
+  {
+   "id": "v058",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.6113,
+    "B": -2.0019,
+    "C": -3.2831,
+    "D": -2.1113
+   }
+  },
+  {
+   "id": "v059",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.8389,
+    "B": -1.1514,
+    "C": -3.8545,
+    "D": -2.4326
+   }
+  },
+  {
+   "id": "v060",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.4775,
+    "B": -1.915,
+    "C": -3.1182,
+    "D": -2.9619
+   }
+  },
+  {
+   "id": "v061",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2064,
+    "B": -1.0033,
+    "C": -2.8158,
+    "D": -2.3001
+   }
+  },
+  {
+   "id": "v062",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.4646,
+    "B": -1.8708,
+    "C": -3.3552,
+    "D": -2.4333
+   }
+  },
+  {
+   "id": "v063",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2885,
+    "B": -0.8822,
+    "C": -3.3197,
+    "D": -2.0385
+   }
+  },
+  {
+   "id": "v064",
+   "category": "vocab",
+   "pred": "D",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -1.4129,
+    "B": -2.3191,
+    "C": -2.5066,
+    "D": -1.1785
+   }
+  },
+  {
+   "id": "v065",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.4617,
+    "B": -0.9773,
+    "C": -3.1648,
+    "D": -1.5398
+   }
+  },
+  {
+   "id": "v066",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -2.0574,
+    "B": -0.2449,
+    "C": -4.6199,
+    "D": -3.2292
+   }
+  },
+  {
+   "id": "v067",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.7593,
+    "B": -0.728,
+    "C": -2.1968,
+    "D": -2.2593
+   }
+  },
+  {
+   "id": "v068",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.4721,
+    "B": -1.519,
+    "C": -1.9252,
+    "D": -1.7534
+   }
+  },
+  {
+   "id": "v069",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.6531,
+    "B": -1.6218,
+    "C": -3.4968,
+    "D": -2.2156
+   }
+  },
+  {
+   "id": "v070",
+   "category": "vocab",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.2811,
+    "B": -2.3436,
+    "C": -4.3749,
+    "D": -3.3593
+   }
+  },
+  {
+   "id": "v071",
+   "category": "vocab",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2995,
+    "B": -0.5652,
+    "C": -3.7527,
+    "D": -2.8308
+   }
+  },
+  {
+   "id": "p001",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.3712,
+    "B": -1.9337,
+    "C": -4.3243,
+    "D": -3.2774
+   }
+  },
+  {
+   "id": "p002",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -2.8975,
+    "B": -0.1475,
+    "C": -5.2725,
+    "D": -4.585
+   }
+  },
+  {
+   "id": "p003",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.7283,
+    "B": -2.3064,
+    "C": -1.5876,
+    "D": -2.6345
+   }
+  },
+  {
+   "id": "p004",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.0887,
+    "B": -0.6825,
+    "C": -4.0106,
+    "D": -2.4637
+   }
+  },
+  {
+   "id": "p005",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.1911,
+    "B": -0.6129,
+    "C": -3.9879,
+    "D": -2.5348
+   }
+  },
+  {
+   "id": "p006",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.7009,
+    "B": -1.3884,
+    "C": -3.7009,
+    "D": -2.5134
+   }
+  },
+  {
+   "id": "p007",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -2.0337,
+    "B": -0.2681,
+    "C": -5.1431,
+    "D": -4.0025
+   }
+  },
+  {
+   "id": "p008",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.2395,
+    "B": -0.7707,
+    "C": -3.8176,
+    "D": -1.8801
+   }
+  },
+  {
+   "id": "p009",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.8164,
+    "B": -2.6133,
+    "C": -3.1133,
+    "D": -1.2383
+   }
+  },
+  {
+   "id": "p010",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.6822,
+    "B": -1.6041,
+    "C": -2.9322,
+    "D": -2.5572
+   }
+  },
+  {
+   "id": "p011",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.0133,
+    "B": -0.9039,
+    "C": -3.5758,
+    "D": -2.6227
+   }
+  },
+  {
+   "id": "p012",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7704,
+    "B": -2.1923,
+    "C": -2.4579,
+    "D": -1.3798
+   }
+  },
+  {
+   "id": "p013",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.9916,
+    "B": -1.6634,
+    "C": -1.7416,
+    "D": -2.3978
+   }
+  },
+  {
+   "id": "p014",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.3569,
+    "B": -0.5601,
+    "C": -4.4663,
+    "D": -2.8569
+   }
+  },
+  {
+   "id": "p015",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.4298,
+    "B": -1.6329,
+    "C": -4.3048,
+    "D": -2.9767
+   }
+  },
+  {
+   "id": "p016",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.538,
+    "B": -0.6943,
+    "C": -2.163,
+    "D": -2.3505
+   }
+  },
+  {
+   "id": "p017",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.0994,
+    "B": -0.99,
+    "C": -2.8025,
+    "D": -2.1463
+   }
+  },
+  {
+   "id": "p018",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.1187,
+    "B": -0.8999,
+    "C": -3.2124,
+    "D": -2.1187
+   }
+  },
+  {
+   "id": "p019",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.6178,
+    "B": -0.4147,
+    "C": -4.1646,
+    "D": -2.6178
+   }
+  },
+  {
+   "id": "p020",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.4125,
+    "B": -1.975,
+    "C": -3.475,
+    "D": -2.3812
+   }
+  },
+  {
+   "id": "p021",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.6151,
+    "B": -1.3026,
+    "C": -3.6932,
+    "D": -2.4589
+   }
+  },
+  {
+   "id": "p022",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.4546,
+    "B": -1.6733,
+    "C": -3.9546,
+    "D": -2.8452
+   }
+  },
+  {
+   "id": "p023",
+   "category": "phrase",
+   "pred": "D",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.8564,
+    "B": -3.2939,
+    "C": -2.1064,
+    "D": -0.6845
+   }
+  },
+  {
+   "id": "p024",
+   "category": "phrase",
+   "pred": "D",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.9415,
+    "B": -1.379,
+    "C": -2.0821,
+    "D": -0.9727
+   }
+  },
+  {
+   "id": "p025",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.6207,
+    "B": -0.4801,
+    "C": -3.7301,
+    "D": -2.2144
+   }
+  },
+  {
+   "id": "p026",
+   "category": "phrase",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.5903,
+    "B": -1.4028,
+    "C": -3.3247,
+    "D": -2.4653
+   }
+  },
+  {
+   "id": "p027",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.4181,
+    "B": -0.465,
+    "C": -4.0118,
+    "D": -3.1525
+   }
+  },
+  {
+   "id": "p028",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.939,
+    "B": -0.314,
+    "C": -3.3452,
+    "D": -2.9702
+   }
+  },
+  {
+   "id": "p029",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -2.6125,
+    "B": -0.1438,
+    "C": -4.8469,
+    "D": -3.6907
+   }
+  },
+  {
+   "id": "p030",
+   "category": "phrase",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.2218,
+    "B": -0.7218,
+    "C": -3.7061,
+    "D": -2.2999
+   }
+  },
+  {
+   "id": "g001",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.8948,
+    "B": -1.0355,
+    "C": -3.6448,
+    "D": -2.973
+   }
+  },
+  {
+   "id": "g002",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.5499,
+    "B": -1.6436,
+    "C": -3.253,
+    "D": -2.4874
+   }
+  },
+  {
+   "id": "g003",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.0243,
+    "B": -0.9618,
+    "C": -4.0868,
+    "D": -2.2118
+   }
+  },
+  {
+   "id": "g004",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.4534,
+    "B": -2.1096,
+    "C": -4.4065,
+    "D": -2.4065
+   }
+  },
+  {
+   "id": "g005",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.4884,
+    "B": -2.004,
+    "C": -3.8165,
+    "D": -2.6134
+   }
+  },
+  {
+   "id": "g006",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.604,
+    "B": -0.4165,
+    "C": -4.3072,
+    "D": -2.8384
+   }
+  },
+  {
+   "id": "g007",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2158,
+    "B": -1.5127,
+    "C": -1.5752,
+    "D": -1.544
+   }
+  },
+  {
+   "id": "g008",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.809,
+    "B": -0.6371,
+    "C": -3.0746,
+    "D": -2.0121
+   }
+  },
+  {
+   "id": "g009",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.6676,
+    "B": -1.4019,
+    "C": -3.7769,
+    "D": -2.0894
+   }
+  },
+  {
+   "id": "g010",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.5554,
+    "B": -1.2898,
+    "C": -4.5085,
+    "D": -3.3679
+   }
+  },
+  {
+   "id": "g011",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.8461,
+    "B": -1.3774,
+    "C": -3.2524,
+    "D": -2.4086
+   }
+  },
+  {
+   "id": "g012",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.1627,
+    "B": -1.4439,
+    "C": -2.272,
+    "D": -1.7564
+   }
+  },
+  {
+   "id": "g013",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.8632,
+    "B": -1.3163,
+    "C": -3.16,
+    "D": -1.9257
+   }
+  },
+  {
+   "id": "g014",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.8599,
+    "B": -1.4067,
+    "C": -2.7817,
+    "D": -1.9067
+   }
+  },
+  {
+   "id": "g015",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.4374,
+    "B": -0.9061,
+    "C": -3.6874,
+    "D": -1.3905
+   }
+  },
+  {
+   "id": "g016",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.6106,
+    "B": -0.9231,
+    "C": -3.1106,
+    "D": -1.3762
+   }
+  },
+  {
+   "id": "g017",
+   "category": "grammar",
+   "pred": "B",
+   "answer": "A",
+   "correct": false,
+   "scores": {
+    "A": -1.3409,
+    "B": -0.9503,
+    "C": -2.1691,
+    "D": -2.3566
+   }
+  },
+  {
+   "id": "g018",
+   "category": "grammar",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.85,
+    "B": -1.5063,
+    "C": -3.5063,
+    "D": -2.2094
+   }
+  },
+  {
+   "id": "i001",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.7194,
+    "B": -1.2975,
+    "C": -2.4694,
+    "D": -1.3913
+   }
+  },
+  {
+   "id": "i002",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.6883,
+    "B": -1.5008,
+    "C": -3.3446,
+    "D": -2.579
+   }
+  },
+  {
+   "id": "i003",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -1.2855,
+    "B": -1.8323,
+    "C": -2.4105,
+    "D": -1.3167
+   }
+  },
+  {
+   "id": "i004",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.8938,
+    "B": -1.3938,
+    "C": -2.5813,
+    "D": -1.9876
+   }
+  },
+  {
+   "id": "i005",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.4589,
+    "B": -0.6464,
+    "C": -3.4589,
+    "D": -2.8027
+   }
+  },
+  {
+   "id": "i006",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.0831,
+    "B": -1.5049,
+    "C": -2.4737,
+    "D": -1.5987
+   }
+  },
+  {
+   "id": "i007",
+   "category": "idiom",
+   "pred": "C",
+   "answer": "C",
+   "correct": true,
+   "scores": {
+    "A": -2.3586,
+    "B": -1.5461,
+    "C": -1.1242,
+    "D": -1.6867
+   }
+  },
+  {
+   "id": "i008",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.4706,
+    "B": -0.7206,
+    "C": -3.205,
+    "D": -2.33
+   }
+  },
+  {
+   "id": "i009",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2683,
+    "B": -0.8777,
+    "C": -2.7215,
+    "D": -2.6902
+   }
+  },
+  {
+   "id": "i010",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -0.8391,
+    "B": -2.4641,
+    "C": -2.1672,
+    "D": -1.886
+   }
+  },
+  {
+   "id": "i011",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.5721,
+    "B": -0.9315,
+    "C": -2.5721,
+    "D": -1.8377
+   }
+  },
+  {
+   "id": "i012",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2302,
+    "B": -1.2146,
+    "C": -1.9802,
+    "D": -1.8083
+   }
+  },
+  {
+   "id": "i013",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -1.0923,
+    "B": -1.7641,
+    "C": -2.6235,
+    "D": -1.5141
+   }
+  },
+  {
+   "id": "i014",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.2593,
+    "B": -2.0406,
+    "C": -1.7906,
+    "D": -1.6343
+   }
+  },
+  {
+   "id": "i015",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.5245,
+    "B": -2.4307,
+    "C": -2.837,
+    "D": -2.1651
+   }
+  },
+  {
+   "id": "i016",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.8602,
+    "B": -0.7664,
+    "C": -3.2977,
+    "D": -2.282
+   }
+  },
+  {
+   "id": "i017",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.7338,
+    "B": -1.1713,
+    "C": -2.2494,
+    "D": -1.4838
+   }
+  },
+  {
+   "id": "i018",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.2117,
+    "B": -1.8367,
+    "C": -2.3992,
+    "D": -1.2117
+   }
+  },
+  {
+   "id": "i019",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.3903,
+    "B": -1.0153,
+    "C": -2.3591,
+    "D": -1.9997
+   }
+  },
+  {
+   "id": "i020",
+   "category": "idiom",
+   "pred": "C",
+   "answer": "C",
+   "correct": true,
+   "scores": {
+    "A": -1.7597,
+    "B": -1.6034,
+    "C": -1.5565,
+    "D": -1.9159
+   }
+  },
+  {
+   "id": "i021",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.2302,
+    "B": -0.9177,
+    "C": -3.2615,
+    "D": -1.949
+   }
+  },
+  {
+   "id": "i022",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.4551,
+    "B": -1.8457,
+    "C": -4.0957,
+    "D": -2.5176
+   }
+  },
+  {
+   "id": "i023",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -1.4634,
+    "B": -1.3696,
+    "C": -2.1196,
+    "D": -1.854
+   }
+  },
+  {
+   "id": "i024",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7743,
+    "B": -1.8211,
+    "C": -2.5711,
+    "D": -1.9461
+   }
+  },
+  {
+   "id": "i025",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.3936,
+    "B": -2.8311,
+    "C": -3.0498,
+    "D": -2.4561
+   }
+  },
+  {
+   "id": "i026",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "D",
+   "correct": false,
+   "scores": {
+    "A": -0.9304,
+    "B": -1.3054,
+    "C": -3.1648,
+    "D": -1.9929
+   }
+  },
+  {
+   "id": "i027",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "B",
+   "correct": false,
+   "scores": {
+    "A": -0.9333,
+    "B": -1.0583,
+    "C": -3.2146,
+    "D": -2.4958
+   }
+  },
+  {
+   "id": "i028",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.5338,
+    "B": -1.0806,
+    "C": -2.3775,
+    "D": -1.5338
+   }
+  },
+  {
+   "id": "i029",
+   "category": "idiom",
+   "pred": "A",
+   "answer": "A",
+   "correct": true,
+   "scores": {
+    "A": -0.7028,
+    "B": -1.7341,
+    "C": -3.1559,
+    "D": -2.1716
+   }
+  },
+  {
+   "id": "i030",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "C",
+   "correct": false,
+   "scores": {
+    "A": -1.3221,
+    "B": -1.1502,
+    "C": -2.7127,
+    "D": -1.3377
+   }
+  },
+  {
+   "id": "i031",
+   "category": "idiom",
+   "pred": "B",
+   "answer": "B",
+   "correct": true,
+   "scores": {
+    "A": -1.5888,
+    "B": -0.7294,
+    "C": -3.3388,
+    "D": -2.9794
+   }
+  }
+ ]
+}
