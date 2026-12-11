@@ -64,6 +64,16 @@ class HFScorer:
         self.model.eval()
         self.letter_ids = self._letter_token_ids()
 
+    @classmethod
+    def from_loaded(cls, model, tokenizer, name: str) -> "HFScorer":
+        """Wrap a model that is already loaded (for example a PEFT model in the demo app)."""
+        import torch
+
+        self = cls.__new__(cls)
+        self.name, self.torch, self.model, self.tokenizer = name, torch, model, tokenizer
+        self.letter_ids = self._letter_token_ids()
+        return self
+
     def _letter_token_ids(self) -> dict[str, list[int]]:
         """Each letter can be one of several tokens ("A" or " A"); score them all."""
         ids: dict[str, list[int]] = {}

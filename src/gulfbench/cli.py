@@ -36,14 +36,17 @@ def cmd_run(args) -> int:
 
         print(f"Loading {args.model} ...", flush=True)
         scorer = HFScorer(args.model, load_in_4bit=args.four_bit, device=args.device)
+        if args.name:
+            scorer.name = args.name
 
     start = time.time()
+    total = len(items) * (4 if args.circular else 1)
 
     def progress(n: int) -> None:
-        if n % 10 == 0 or n == len(items):
-            print(f"  {n}/{len(items)}  ({time.time() - start:.0f}s)", flush=True)
+        if n % 20 == 0 or n == total:
+            print(f"  {n}/{total} prompts  ({time.time() - start:.0f}s)", flush=True)
 
-    records = evaluate(items, scorer, progress)
+    records = evaluate(items, scorer, progress, circular=args.circular)
     summary = summarize(records)
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -55,6 +58,8 @@ def cmd_run(args) -> int:
     print(f"{scorer.name}: {summary['accuracy']:.1%} on {summary['n']} questions -> {out}")
     for cat, acc in summary["by_category"].items():
         print(f"  {cat:8s} {acc:.1%}")
+    if "circular_accuracy" in summary:
+        print(f"  circular {summary['circular_accuracy']:.1%}")
     return 0
 
 
@@ -81,6 +86,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--limit", type=int, default=0, help="only the first N questions")
     p.add_argument("--4bit", dest="four_bit", action="store_true", help="load in 4-bit (needs a GPU + bitsandbytes)")
     p.add_argument("--device", choices=["cpu", "auto"], default="auto")
+    p.add_argument("--name", help="name to report results under (default: the model id or path)")
+    p.add_argument(
+        "--circular",
+        action="store_true",
+        help="also ask each question with the choices rotated 4 ways; correct only if all 4 are right",
+    )
     p.set_defaults(func=cmd_run)
 
     p = sub.add_parser("report", help="build the leaderboard from results/")

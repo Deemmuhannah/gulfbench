@@ -43,3 +43,53 @@ def test_cli_run_and_report_with_random_baseline(tmp_path, capsys):
     results = load_results(tmp_path)
     table = leaderboard_markdown(results)
     assert "random-baseline" in table and "| 1 |" in table
+
+
+def _oracle_for(items):
+    from gulfbench.data import format_prompt, rotate
+
+    answers = {}
+    for it in items:
+        for k in range(4):
+            r = rotate(it, k)
+            answers[format_prompt(r)] = r.answer_letter
+    return lambda prompt: {l: (1.0 if l == answers[prompt] else 0.0) for l in "ABCD"}
+
+
+def test_rotation_moves_answer_to_every_letter():
+    from gulfbench.data import rotate
+
+    for it in load_items():
+        letters = {rotate(it, k).answer_letter for k in range(4)}
+        assert letters == set("ABCD")
+        assert rotate(it, 0) == it
+        for k in range(4):
+            r = rotate(it, k)
+            assert r.choices[r.answer] == it.choices[it.answer]
+
+
+def test_circular_oracle_is_perfect_and_letter_bias_scores_zero():
+    items = load_items()
+    s = summarize(evaluate(items, _oracle_for(items), circular=True))
+    assert s["accuracy"] == 1.0 and s["circular_accuracy"] == 1.0
+    always_a = summarize(evaluate(items, lambda p: {"A": 1, "B": 0, "C": 0, "D": 0}, circular=True))
+    assert always_a["accuracy"] > 0.1
+    assert always_a["circular_accuracy"] == 0.0
+
+
+def test_circular_does_not_change_standard_result():
+    items = load_items()
+    from gulfbench.models import RandomScorer
+
+    plain = summarize(evaluate(items, RandomScorer()))
+    circ = summarize(evaluate(items, RandomScorer(), circular=True))
+    assert plain["accuracy"] == circ["accuracy"]
+    assert "circular_accuracy" not in plain
+
+
+def test_cli_circular_report(tmp_path):
+    assert main(["run", "--model", "random", "--circular", "--out", str(tmp_path)]) == 0
+    saved = json.loads((tmp_path / "random-baseline.json").read_text(encoding="utf-8"))
+    assert 0.0 <= saved["summary"]["circular_accuracy"] < 0.1
+    table = leaderboard_markdown(load_results(tmp_path))
+    assert "Circular" in table

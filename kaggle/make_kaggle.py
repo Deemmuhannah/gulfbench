@@ -1,8 +1,9 @@
 """Package GulfBench for Kaggle.
 
 Builds two folders under kaggle/build/:
-  code/    the project (src, data, pyproject) as a private Kaggle dataset
-  kernel/  a GPU notebook that installs the project and runs every model
+  code/    the project (src, data, finetune, pyproject) as a private Kaggle dataset
+  <slug>/  a GPU notebook: either scores every model (default), or with --finetune trains
+           a LoRA adapter on Saudi dialect and scores the fine-tuned model
 
 Usage:
   python kaggle/make_kaggle.py --user YOUR_KAGGLE_USERNAME
@@ -11,6 +12,8 @@ Usage:
   kaggle kernels push -p kaggle/build/gulfbench-run --accelerator NvidiaTeslaT4   # 2x T4 GPU
   kaggle kernels status YOUR_KAGGLE_USERNAME/gulfbench-run
   kaggle kernels output YOUR_KAGGLE_USERNAME/gulfbench-run -p results
+
+  python kaggle/make_kaggle.py --user YOUR_KAGGLE_USERNAME --finetune   # builds gulfbench-finetune
 """
 
 from __future__ import annotations
@@ -24,6 +27,9 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "kaggle" / "build"
 CODE_SLUG = "gulfbench-code"
 KERNEL_SLUG = "gulfbench-run"
+FINETUNE_SLUG = "gulfbench-finetune"
+FINETUNE_BASE = "Qwen/Qwen2.5-1.5B-Instruct"
+FINETUNE_NAME = "DeemAlmuhanna/Qwen2.5-1.5B-Instruct-Gulf"
 
 
 def md(s: str) -> dict:
@@ -76,7 +82,7 @@ NOTEBOOK_CELLS = [
         "MODELS = __MODELS__\n"
         "for model in MODELS:\n"
         "    big = model != 'random' and not any(s in model for s in SMALL)\n"
-        "    cmd = ['gulfbench', 'run', '--model', model, '--out', '/kaggle/working/results'] + (['--4bit'] if big else [])\n"
+        "    cmd = ['gulfbench', 'run', '--model', model, '--circular', '--out', '/kaggle/working/results'] + (['--4bit'] if big else [])\n"
         "    print('\\n$', ' '.join(cmd), flush=True)\n"
         "    t = time.time()\n"
         "    ok = subprocess.run(cmd).returncode == 0\n"
@@ -94,14 +100,52 @@ NOTEBOOK_CELLS = [
 ]
 
 
-def build(user: str, slug: str = KERNEL_SLUG, models: list[str] | None = None) -> None:
+SETUP_CELL = NOTEBOOK_CELLS[1]
+
+FINETUNE_CELLS = [
+    md(
+        "# GulfBench: LoRA fine-tune on Saudi dialect\n\n"
+        f"Fine-tunes `{FINETUNE_BASE}` with LoRA on `HeshamHaroon/saudi-dialect-conversations`, "
+        "merges the adapter, and scores the result on GulfBench (standard and circular).\n"
+        "Outputs: `adapter/` (LoRA weights + training stats) and `results/`."
+    ),
+    SETUP_CELL,
+    code(
+        "subprocess.run(['pip', 'install', '-q', 'peft', 'datasets'], check=True)\n"
+        "env = dict(os.environ, CUDA_VISIBLE_DEVICES='0', HF_HOME='/tmp/hf')\n"
+        f"cmd = ['python', 'finetune/train_lora.py', '--base', '{FINETUNE_BASE}', '--out', '/kaggle/working/adapter']\n"
+        "print('$', ' '.join(cmd), flush=True)\n"
+        "subprocess.run(cmd, check=True, env=env)\n"
+        "shutil.rmtree('/kaggle/working/adapter/checkpoints', ignore_errors=True)"
+    ),
+    code(
+        "import torch\n"
+        "from peft import PeftModel\n"
+        "from transformers import AutoModelForCausalLM, AutoTokenizer\n"
+        "os.environ['HF_HOME'] = '/tmp/hf'\n"
+        f"base = AutoModelForCausalLM.from_pretrained('{FINETUNE_BASE}', dtype=torch.float16)\n"
+        "merged = PeftModel.from_pretrained(base, '/kaggle/working/adapter').merge_and_unload()\n"
+        "merged.save_pretrained('/tmp/merged')\n"
+        "AutoTokenizer.from_pretrained('/kaggle/working/adapter').save_pretrained('/tmp/merged')\n"
+        "del base, merged\n"
+        f"for model, name in [('/tmp/merged', '{FINETUNE_NAME}'), ('{FINETUNE_BASE}', None)]:\n"
+        "    cmd = ['gulfbench', 'run', '--model', model, '--circular', '--out', '/kaggle/working/results'] + (['--name', name] if name else [])\n"
+        "    print('\\n$', ' '.join(cmd), flush=True)\n"
+        "    subprocess.run(cmd, check=True)\n"
+        "shutil.rmtree('/kaggle/working/gulfbench', ignore_errors=True)\n"
+        "print(open('/kaggle/working/adapter/training_stats.json').read())"
+    ),
+]
+
+
+def build(user: str, slug: str = KERNEL_SLUG, models: list[str] | None = None, finetune: bool = False) -> None:
     models = models or None
     shutil.rmtree(BUILD / "code", ignore_errors=True)
     shutil.rmtree(BUILD / slug, ignore_errors=True)
 
     code_dir = BUILD / "code"
     code_dir.mkdir(parents=True)
-    for name in ("src", "data"):
+    for name in ("src", "data", "finetune"):
         shutil.copytree(ROOT / name, code_dir / name, ignore=shutil.ignore_patterns("__pycache__", "*.egg-info"))
     for name in ("pyproject.toml", "README.md"):
         shutil.copy(ROOT / name, code_dir / name)
@@ -113,7 +157,9 @@ def build(user: str, slug: str = KERNEL_SLUG, models: list[str] | None = None) -
     kernel_dir = BUILD / slug
     kernel_dir.mkdir(parents=True)
     notebook = {
-        "cells": [dict(c, source=c["source"].replace("__MODELS__", repr(models) if models else "['random'] + DEFAULT_MODELS")) for c in NOTEBOOK_CELLS],
+        "cells": FINETUNE_CELLS
+        if finetune
+        else [dict(c, source=c["source"].replace("__MODELS__", repr(models) if models else "['random'] + DEFAULT_MODELS")) for c in NOTEBOOK_CELLS],
         "metadata": {"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}},
         "nbformat": 4,
         "nbformat_minor": 5,
@@ -144,7 +190,8 @@ def build(user: str, slug: str = KERNEL_SLUG, models: list[str] | None = None) -
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--user", required=True, help="your Kaggle username")
-    parser.add_argument("--slug", default=KERNEL_SLUG, help="notebook name on Kaggle")
+    parser.add_argument("--slug", help="notebook name on Kaggle")
     parser.add_argument("--models", nargs="*", help="only these models (default: all)")
+    parser.add_argument("--finetune", action="store_true", help="build the LoRA fine-tuning notebook instead")
     a = parser.parse_args()
-    build(a.user, a.slug, a.models)
+    build(a.user, a.slug or (FINETUNE_SLUG if a.finetune else KERNEL_SLUG), a.models, a.finetune)

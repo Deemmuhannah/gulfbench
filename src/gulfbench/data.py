@@ -105,6 +105,21 @@ def load_items(path: Path | str = DEFAULT_PATH) -> list[Item]:
     return [build_item(r) for r in rows]
 
 
+def rotate(item: Item, k: int) -> Item:
+    """Shift the choices k places to the left. Used by circular evaluation: across the four
+    rotations the correct answer appears once under each letter."""
+    n = len(item.choices)
+    k %= n
+    return Item(
+        id=item.id,
+        category=item.category,
+        sentence=item.sentence,
+        question=item.question,
+        choices=item.choices[k:] + item.choices[:k],
+        answer=(item.answer - k) % n,
+    )
+
+
 def format_prompt(item: Item) -> str:
     lines = [INSTRUCTION, "", item.question, ""]
     lines += [f"{LETTERS[i]}. {c}" for i, c in enumerate(item.choices)]
