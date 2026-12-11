@@ -12,7 +12,9 @@ CATEGORY_NAMES = {"vocab": "Vocabulary", "phrase": "Social phrases", "grammar": 
 
 def load_results(results_dir: Path | str) -> list[dict]:
     results = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(results_dir).glob("*.json"))]
-    return sorted(results, key=lambda r: r["summary"]["accuracy"], reverse=True)
+    # Rank by the circular score when every result has one: it is the stricter measure.
+    key = "circular_accuracy" if results and all("circular_accuracy" in r["summary"] for r in results) else "accuracy"
+    return sorted(results, key=lambda r: (r["summary"][key], r["summary"]["accuracy"]), reverse=True)
 
 
 def has_circular(results: list[dict]) -> bool:
@@ -21,13 +23,14 @@ def has_circular(results: list[dict]) -> bool:
 
 def leaderboard_markdown(results: list[dict]) -> str:
     circular = has_circular(results)
-    head = ["Rank", "Model", "Standard"] + (["Circular"] if circular else []) + [CATEGORY_NAMES[c] for c in CATEGORIES]
+    head = ["Rank", "Model"] + (["Circular"] if circular else []) + ["Standard"] + [CATEGORY_NAMES[c] for c in CATEGORIES]
     lines = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for rank, r in enumerate(results, 1):
         s = r["summary"]
-        cells = [str(rank), f"`{r['model']}`", f"**{s['accuracy']:.1%}**"]
+        cells = [str(rank), f"`{r['model']}`"]
         if circular:
-            cells.append(f"{s['circular_accuracy']:.1%}")
+            cells.append(f"**{s['circular_accuracy']:.1%}**")
+        cells.append(f"{s['accuracy']:.1%}" if circular else f"**{s['accuracy']:.1%}**")
         cells += [f"{s['by_category'][c]:.1%}" if c in s["by_category"] else "-" for c in CATEGORIES]
         lines.append("| " + " | ".join(cells) + " |")
     n = results[0]["summary"]["n"] if results else 0

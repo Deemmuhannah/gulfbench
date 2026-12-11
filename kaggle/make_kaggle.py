@@ -112,6 +112,8 @@ FINETUNE_CELLS = [
     SETUP_CELL,
     code(
         "subprocess.run(['pip', 'install', '-q', 'peft', 'datasets'], check=True)\n"
+        "# Kaggle ships an old torchao that the current peft refuses to load; peft works without it.\n"
+        "subprocess.run(['pip', 'uninstall', '-y', '-q', 'torchao'])\n"
         "env = dict(os.environ, CUDA_VISIBLE_DEVICES='0', HF_HOME='/tmp/hf')\n"
         f"cmd = ['python', 'finetune/train_lora.py', '--base', '{FINETUNE_BASE}', '--out', '/kaggle/working/adapter']\n"
         "print('$', ' '.join(cmd), flush=True)\n"

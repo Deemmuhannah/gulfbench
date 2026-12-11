@@ -8,6 +8,13 @@
    "idiom": 0.8387096774193549,
    "phrase": 0.7666666666666667,
    "vocab": 0.8028169014084507
+  },
+  "circular_accuracy": 0.6666666666666666,
+  "circular_by_category": {
+   "grammar": 0.7777777777777778,
+   "idiom": 0.6129032258064516,
+   "phrase": 0.6,
+   "vocab": 0.6901408450704225
   }
  },
  "records": [
@@ -22,7 +29,20 @@
     "B": -0.0,
     "C": -22.1875,
     "D": -20.125
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v002",
@@ -35,7 +55,20 @@
     "B": -20.0,
     "C": -23.625,
     "D": -23.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v003",
@@ -48,7 +81,20 @@
     "B": -24.5625,
     "C": 0.0,
     "D": -23.75
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v004",
@@ -61,7 +107,20 @@
     "B": -15.125,
     "C": -15.0,
     "D": -19.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v005",
@@ -74,7 +133,20 @@
     "B": -0.0,
     "C": -22.875,
     "D": -20.5
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v006",
@@ -87,7 +159,20 @@
     "B": -11.75,
     "C": -16.25,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v007",
@@ -100,7 +185,20 @@
     "B": -0.0012,
     "C": -20.5012,
     "D": -20.0012
-   }
+   },
+   "circular_preds": [
+    "B",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v008",
@@ -113,7 +211,20 @@
     "B": -0.0,
     "C": -22.25,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v009",
@@ -126,7 +237,20 @@
     "B": -20.375,
     "C": -23.375,
     "D": -20.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v010",
@@ -139,7 +263,20 @@
     "B": -7.6255,
     "C": -10.6255,
     "D": -0.0005
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v011",
@@ -152,7 +289,20 @@
     "B": -7.1258,
     "C": -10.6258,
     "D": -0.0008
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "D"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v012",
@@ -165,7 +315,20 @@
     "B": -20.5,
     "C": -23.625,
     "D": -23.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v013",
@@ -178,7 +341,20 @@
     "B": -20.5001,
     "C": -9.6251,
     "D": -0.0001
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v014",
@@ -191,7 +367,20 @@
     "B": -19.375,
     "C": -19.75,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v015",
@@ -204,7 +393,20 @@
     "B": -20.625,
     "C": 0.0,
     "D": -21.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v016",
@@ -217,7 +419,20 @@
     "B": -5.9086,
     "C": -0.0336,
     "D": -3.5336
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v017",
@@ -230,7 +445,20 @@
     "B": -16.75,
     "C": -22.25,
     "D": -21.125
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v018",
@@ -243,7 +471,20 @@
     "B": -17.5,
     "C": -15.25,
     "D": -20.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v019",
@@ -256,7 +497,20 @@
     "B": -19.375,
     "C": 0.0,
     "D": -18.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v020",
@@ -269,7 +523,20 @@
     "B": -0.3796,
     "C": -7.5046,
     "D": -2.7546
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v021",
@@ -282,7 +549,20 @@
     "B": -18.2504,
     "C": -18.6254,
     "D": -7.8754
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "B",
+    "B"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v022",
@@ -295,7 +575,20 @@
     "B": -18.625,
     "C": -21.875,
     "D": -22.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v023",
@@ -308,7 +601,20 @@
     "B": -14.2502,
     "C": -18.6252,
     "D": -0.0002
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "C"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v024",
@@ -321,7 +627,20 @@
     "B": -17.375,
     "C": -20.75,
     "D": -21.0
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v025",
@@ -334,7 +653,20 @@
     "B": 0.0,
     "C": -17.625,
     "D": -17.125
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v026",
@@ -347,7 +679,20 @@
     "B": -18.25,
     "C": -22.25,
     "D": -21.125
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v027",
@@ -360,7 +705,20 @@
     "B": -17.0,
     "C": -0.0,
     "D": -16.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "C",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v028",
@@ -373,7 +731,20 @@
     "B": -13.625,
     "C": -22.0,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "A",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v029",
@@ -386,7 +757,20 @@
     "B": -18.125,
     "C": -15.0,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v030",
@@ -399,7 +783,20 @@
     "B": -11.25,
     "C": -0.0,
     "D": -15.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v031",
@@ -412,7 +809,20 @@
     "B": -18.0,
     "C": 0.0,
     "D": -19.75
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "B",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v032",
@@ -425,7 +835,20 @@
     "B": -7.2507,
     "C": -0.0007,
     "D": -18.2507
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "C"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v033",
@@ -438,7 +861,20 @@
     "B": -0.0001,
     "C": -9.1251,
     "D": -16.6251
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "A",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v034",
@@ -451,7 +887,20 @@
     "B": -22.875,
     "C": 0.0,
     "D": -22.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v035",
@@ -464,7 +913,20 @@
     "B": -17.5,
     "C": -20.875,
     "D": -19.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v036",
@@ -477,7 +939,20 @@
     "B": -13.6483,
     "C": -10.2733,
     "D": -0.0233
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v037",
@@ -490,7 +965,20 @@
     "B": -17.625,
     "C": -23.25,
     "D": -21.75
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v038",
@@ -503,7 +991,20 @@
     "B": -17.375,
     "C": 0.0,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v039",
@@ -516,7 +1017,20 @@
     "B": -6.876,
     "C": -0.001,
     "D": -14.001
-   }
+   },
+   "circular_preds": [
+    "C",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v040",
@@ -529,7 +1043,20 @@
     "B": -0.0549,
     "C": -11.5549,
     "D": -10.6799
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "A",
+    "C"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v041",
@@ -542,7 +1069,20 @@
     "B": -12.5,
     "C": -0.0,
     "D": -19.75
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v042",
@@ -555,7 +1095,20 @@
     "B": -22.25,
     "C": 0.0,
     "D": -20.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v043",
@@ -568,7 +1121,20 @@
     "B": -13.125,
     "C": -20.0,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v044",
@@ -581,7 +1147,20 @@
     "B": -10.6286,
     "C": -17.8786,
     "D": -5.6286
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v045",
@@ -594,7 +1173,20 @@
     "B": -16.25,
     "C": -17.25,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v046",
@@ -607,7 +1199,20 @@
     "B": -19.375,
     "C": 0.0,
     "D": -21.875
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v047",
@@ -620,7 +1225,20 @@
     "B": -0.0,
     "C": -23.5,
     "D": -20.625
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v048",
@@ -633,7 +1251,20 @@
     "B": -16.0,
     "C": -15.25,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v049",
@@ -646,7 +1277,20 @@
     "B": -0.0001,
     "C": -18.3751,
     "D": -9.2501
-   }
+   },
+   "circular_preds": [
+    "B",
+    "C",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v050",
@@ -659,7 +1303,20 @@
     "B": -19.875,
     "C": -22.75,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v051",
@@ -672,7 +1329,20 @@
     "B": -18.25,
     "C": 0.0,
     "D": -21.625
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v052",
@@ -685,7 +1355,20 @@
     "B": -0.001,
     "C": -22.376,
     "D": -19.876
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v053",
@@ -698,7 +1381,20 @@
     "B": -14.625,
     "C": -0.0,
     "D": -13.5
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v054",
@@ -711,7 +1407,20 @@
     "B": -14.25,
     "C": -0.0,
     "D": -18.25
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v055",
@@ -724,7 +1433,20 @@
     "B": -14.625,
     "C": -17.25,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v056",
@@ -737,7 +1459,20 @@
     "B": -0.0,
     "C": -22.625,
     "D": -22.625
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v057",
@@ -750,7 +1485,20 @@
     "B": -5.754,
     "C": -7.129,
     "D": -10.379
-   }
+   },
+   "circular_preds": [
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v058",
@@ -763,7 +1511,20 @@
     "B": -20.0,
     "C": -21.0,
     "D": -23.0
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v059",
@@ -776,7 +1537,20 @@
     "B": -0.0,
     "C": -18.875,
     "D": -13.75
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v060",
@@ -789,7 +1563,20 @@
     "B": -13.625,
     "C": -16.875,
     "D": -19.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v061",
@@ -802,7 +1589,20 @@
     "B": -17.625,
     "C": 0.0,
     "D": -19.875
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v062",
@@ -815,7 +1615,20 @@
     "B": -0.0,
     "C": -23.875,
     "D": -22.5
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v063",
@@ -828,7 +1641,20 @@
     "B": -20.75,
     "C": 0.0,
     "D": -22.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v064",
@@ -841,7 +1667,20 @@
     "B": -15.375,
     "C": -18.25,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v065",
@@ -854,7 +1693,20 @@
     "B": -14.5381,
     "C": -0.0381,
     "D": -3.2881
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "C",
+    "D"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "v066",
@@ -867,7 +1719,20 @@
     "B": -0.0001,
     "C": -16.6251,
     "D": -13.1251
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v067",
@@ -880,7 +1745,20 @@
     "B": -0.0,
     "C": -21.0,
     "D": -19.0
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v068",
@@ -893,7 +1771,20 @@
     "B": -21.125,
     "C": 0.0,
     "D": -21.875
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v069",
@@ -906,7 +1797,20 @@
     "B": -4.0201,
     "C": -9.5201,
     "D": -0.2701
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v070",
@@ -919,7 +1823,20 @@
     "B": -12.5,
     "C": -15.75,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "v071",
@@ -932,7 +1849,20 @@
     "B": -22.25,
     "C": 0.0,
     "D": -22.5
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p001",
@@ -945,7 +1875,20 @@
     "B": -5.007,
     "C": -10.632,
     "D": -0.007
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p002",
@@ -958,7 +1901,20 @@
     "B": -0.0,
     "C": -10.5,
     "D": -13.625
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "A",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p003",
@@ -971,7 +1927,20 @@
     "B": -0.0002,
     "C": -19.3752,
     "D": -17.3752
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "B"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p004",
@@ -984,7 +1953,20 @@
     "B": -4.511,
     "C": -20.386,
     "D": -19.761
-   }
+   },
+   "circular_preds": [
+    "A",
+    "A",
+    "D",
+    "B"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p005",
@@ -997,7 +1979,20 @@
     "B": -0.0007,
     "C": -13.1257,
     "D": -9.6257
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p006",
@@ -1010,7 +2005,20 @@
     "B": -9.6251,
     "C": -13.7501,
     "D": -15.0001
-   }
+   },
+   "circular_preds": [
+    "A",
+    "A",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p007",
@@ -1023,7 +2031,20 @@
     "B": -16.5,
     "C": -20.625,
     "D": -19.875
-   }
+   },
+   "circular_preds": [
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p008",
@@ -1036,7 +2057,20 @@
     "B": -14.0,
     "C": -18.125,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p009",
@@ -1049,7 +2083,20 @@
     "B": -19.125,
     "C": -21.375,
     "D": -21.875
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p010",
@@ -1062,7 +2109,20 @@
     "B": -19.5,
     "C": 0.0,
     "D": -22.625
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p011",
@@ -1075,7 +2135,20 @@
     "B": -14.25,
     "C": -19.25,
     "D": -17.125
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p012",
@@ -1088,7 +2161,20 @@
     "B": -19.75,
     "C": -20.5,
     "D": -23.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p013",
@@ -1101,7 +2187,20 @@
     "B": -20.25,
     "C": 0.0,
     "D": -23.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p014",
@@ -1114,7 +2213,20 @@
     "B": -1.1369,
     "C": -19.0119,
     "D": -16.5119
-   }
+   },
+   "circular_preds": [
+    "A",
+    "A",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p015",
@@ -1127,7 +2239,20 @@
     "B": -23.25,
     "C": 0.0,
     "D": -22.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p016",
@@ -1140,7 +2265,20 @@
     "B": -4.4417,
     "C": -0.0667,
     "D": -2.9417
-   }
+   },
+   "circular_preds": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p017",
@@ -1153,7 +2291,20 @@
     "B": -0.0,
     "C": -15.875,
     "D": -17.25
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "B",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p018",
@@ -1166,7 +2317,20 @@
     "B": -15.25,
     "C": -20.125,
     "D": -21.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "C"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p019",
@@ -1179,7 +2343,20 @@
     "B": -13.5,
     "C": -20.375,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p020",
@@ -1192,7 +2369,20 @@
     "B": -16.0,
     "C": -19.375,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p021",
@@ -1205,7 +2395,20 @@
     "B": -1.3137,
     "C": -7.6887,
     "D": -11.5637
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p022",
@@ -1218,7 +2421,20 @@
     "B": -20.0,
     "C": -23.5,
     "D": -22.75
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p023",
@@ -1231,7 +2447,20 @@
     "B": -14.375,
     "C": -16.625,
     "D": -15.75
-   }
+   },
+   "circular_preds": [
+    "A",
+    "C",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "p024",
@@ -1244,7 +2473,20 @@
     "B": -17.0,
     "C": 0.0,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p025",
@@ -1257,7 +2499,20 @@
     "B": -7.0009,
     "C": -17.1259,
     "D": -0.0009
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p026",
@@ -1270,7 +2525,20 @@
     "B": -22.0,
     "C": 0.0,
     "D": -21.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p027",
@@ -1283,7 +2551,20 @@
     "B": -0.0,
     "C": -22.5,
     "D": -20.125
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p028",
@@ -1296,7 +2577,20 @@
     "B": -19.625,
     "C": 0.0,
     "D": -20.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p029",
@@ -1309,7 +2603,20 @@
     "B": -23.375,
     "C": -0.0,
     "D": -21.8125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "p030",
@@ -1322,7 +2629,20 @@
     "B": -15.375,
     "C": -0.0,
     "D": -14.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "C",
+    "D"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "g001",
@@ -1335,7 +2655,20 @@
     "B": -11.5,
     "C": -13.5,
     "D": -14.75
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "g002",
@@ -1348,7 +2681,20 @@
     "B": -20.625,
     "C": 0.0,
     "D": -21.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g003",
@@ -1361,7 +2707,20 @@
     "B": -17.875,
     "C": -22.875,
     "D": -22.0
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g004",
@@ -1374,7 +2733,20 @@
     "B": -0.1602,
     "C": -13.7852,
     "D": -12.4102
-   }
+   },
+   "circular_preds": [
+    "B",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "g005",
@@ -1387,7 +2759,20 @@
     "B": -19.0007,
     "C": -18.2507,
     "D": -0.0007
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g006",
@@ -1400,7 +2785,20 @@
     "B": -0.0,
     "C": -24.0,
     "D": -23.625
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g007",
@@ -1413,7 +2811,20 @@
     "B": -23.75,
     "C": 0.0,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g008",
@@ -1426,7 +2837,20 @@
     "B": -0.0,
     "C": -21.625,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g009",
@@ -1439,7 +2863,20 @@
     "B": -10.2986,
     "C": -16.5486,
     "D": -3.0486
-   }
+   },
+   "circular_preds": [
+    "A",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "g010",
@@ -1452,7 +2889,20 @@
     "B": -0.0,
     "C": -24.0,
     "D": -21.875
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g011",
@@ -1465,7 +2915,20 @@
     "B": -15.1302,
     "C": -5.2552,
     "D": -18.3802
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g012",
@@ -1478,7 +2941,20 @@
     "B": -2.6949,
     "C": -17.4449,
     "D": -0.0699
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g013",
@@ -1491,7 +2967,20 @@
     "B": -19.5,
     "C": -21.625,
     "D": -21.875
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g014",
@@ -1504,7 +2993,20 @@
     "B": -16.75,
     "C": -16.375,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g015",
@@ -1517,7 +3019,20 @@
     "B": -0.0007,
     "C": -16.2507,
     "D": -7.2507
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "A",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "g016",
@@ -1530,7 +3045,20 @@
     "B": -17.5,
     "C": -19.625,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g017",
@@ -1543,7 +3071,20 @@
     "B": -15.5,
     "C": -14.75,
     "D": -18.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "g018",
@@ -1556,7 +3097,20 @@
     "B": -18.125,
     "C": 0.0,
     "D": -17.375
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i001",
@@ -1569,7 +3123,20 @@
     "B": -18.25,
     "C": -16.0,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i002",
@@ -1582,7 +3149,20 @@
     "B": -0.0032,
     "C": -22.2532,
     "D": -20.5032
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "B"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i003",
@@ -1595,7 +3175,20 @@
     "B": -0.0,
     "C": -22.25,
     "D": -22.5
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i004",
@@ -1608,7 +3201,20 @@
     "B": -12.3869,
     "C": -0.3869,
     "D": -15.6369
-   }
+   },
+   "circular_preds": [
+    "C",
+    "D",
+    "C",
+    "D"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i005",
@@ -1621,7 +3227,20 @@
     "B": -0.0,
     "C": -22.625,
     "D": -15.0
-   }
+   },
+   "circular_preds": [
+    "B",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i006",
@@ -1634,7 +3253,20 @@
     "B": -15.0,
     "C": -17.0,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i007",
@@ -1647,7 +3279,20 @@
     "B": -14.125,
     "C": -0.0,
     "D": -19.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "A"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i008",
@@ -1660,7 +3305,20 @@
     "B": -17.625,
     "C": -0.0,
     "D": -21.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "B"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i009",
@@ -1673,7 +3331,20 @@
     "B": -18.75,
     "C": 0.0,
     "D": -22.75
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i010",
@@ -1686,7 +3357,20 @@
     "B": -19.75,
     "C": -0.0,
     "D": -20.625
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i011",
@@ -1699,7 +3383,20 @@
     "B": -0.0,
     "C": -24.125,
     "D": -23.25
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i012",
@@ -1712,7 +3409,20 @@
     "B": -21.875,
     "C": -0.0,
     "D": -22.0
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i013",
@@ -1725,7 +3435,20 @@
     "B": -17.125,
     "C": -22.25,
     "D": -20.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i014",
@@ -1738,7 +3461,20 @@
     "B": -14.136,
     "C": -0.011,
     "D": -4.511
-   }
+   },
+   "circular_preds": [
+    "C",
+    "C",
+    "A",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i015",
@@ -1751,7 +3487,20 @@
     "B": -14.3769,
     "C": -14.1269,
     "D": -0.2519
-   }
+   },
+   "circular_preds": [
+    "D",
+    "D",
+    "B",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i016",
@@ -1764,7 +3513,20 @@
     "B": -18.25,
     "C": -16.875,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i017",
@@ -1777,7 +3539,20 @@
     "B": -18.75,
     "C": -17.0,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i018",
@@ -1790,7 +3565,20 @@
     "B": -11.75,
     "C": -0.0,
     "D": -19.125
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i019",
@@ -1803,7 +3591,20 @@
     "B": -15.6262,
     "C": -0.0012,
     "D": -18.3762
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "B"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i020",
@@ -1816,7 +3617,20 @@
     "B": -22.0,
     "C": -0.0,
     "D": -21.25
-   }
+   },
+   "circular_preds": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i021",
@@ -1829,7 +3643,20 @@
     "B": -5.5041,
     "C": -16.1291,
     "D": -0.0041
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i022",
@@ -1842,7 +3669,20 @@
     "B": -15.5,
     "C": -22.375,
     "D": -22.0
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i023",
@@ -1855,7 +3695,20 @@
     "B": -0.0,
     "C": -22.5,
     "D": -21.75
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i024",
@@ -1868,7 +3721,20 @@
     "B": -18.375,
     "C": -20.875,
     "D": -22.25
-   }
+   },
+   "circular_preds": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i025",
@@ -1881,7 +3747,20 @@
     "B": -17.125,
     "C": -10.5,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "B",
+    "A",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i026",
@@ -1894,7 +3773,20 @@
     "B": -17.125,
     "C": -19.625,
     "D": -0.0
-   }
+   },
+   "circular_preds": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i027",
@@ -1907,7 +3799,20 @@
     "B": -0.0,
     "C": -21.375,
     "D": -19.125
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i028",
@@ -1920,7 +3825,20 @@
     "B": -0.0,
     "C": -14.625,
     "D": -17.75
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   },
   {
    "id": "i029",
@@ -1933,7 +3851,20 @@
     "B": -17.0,
     "C": -19.25,
     "D": -20.5
-   }
+   },
+   "circular_preds": [
+    "A",
+    "B",
+    "C",
+    "B"
+   ],
+   "circular_answers": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i030",
@@ -1946,7 +3877,20 @@
     "B": -12.3753,
     "C": -8.1253,
     "D": -12.2503
-   }
+   },
+   "circular_preds": [
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "circular_answers": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "circular_correct": false
   },
   {
    "id": "i031",
@@ -1959,7 +3903,20 @@
     "B": 0.0,
     "C": -22.625,
     "D": -21.0
-   }
+   },
+   "circular_preds": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_answers": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "circular_correct": true
   }
  ]
 }

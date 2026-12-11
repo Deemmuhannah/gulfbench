@@ -1,0 +1,39 @@
+{
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "dataset": "HeshamHaroon/saudi-dialect-conversations",
+ "args": {
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "out": "/kaggle/working/adapter",
+  "epochs": 2.0,
+  "lr": 0.0002,
+  "rank": 16,
+  "max_len": 512,
+  "batch": 4,
+  "grad_accum": 4,
+  "max_steps": -1,
+  "limit": 0,
+  "seed": 42
+ },
+ "source_conversations": 3545,
+ "dropped_bad_format": 1,
+ "benchmark_items_in_training_text": {
+  "p001": 2,
+  "p002": 1784,
+  "p003": 958,
+  "p006": 1,
+  "p007": 21,
+  "p009": 1,
+  "p010": 154,
+  "p022": 19,
+  "v001": 1
+ },
+ "training_examples": 7088,
+ "train": 6734,
+ "eval": 354,
+ "train_loss": 1.727223818772196,
+ "eval_loss": 1.7298792600631714,
+ "eval_runtime": 26.8255,
+ "eval_samples_per_second": 13.196,
+ "eval_steps_per_second": 3.318,
+ "epoch": 2.0
+}
