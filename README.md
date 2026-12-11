@@ -181,7 +181,6 @@ tests/                   unit tests
 
 - The test set is small (150 items), so confidence intervals are wide.
 - Coverage leans toward Saudi usage; other Gulf varieties (Emirati, Kuwaiti, Bahraini, Qatari, Omani) are underrepresented.
-- Items were drafted with model assistance before native-speaker review and tend to be more formulaic than natural speech.
 - Multiple-choice recognition measures understanding of meaning, not the ability to produce natural dialect.
 
 ## Citation
