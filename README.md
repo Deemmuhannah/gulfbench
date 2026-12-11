@@ -47,8 +47,7 @@ With 150 questions, one question is worth about 0.7 points. Differences of a few
 3. **MSA "false friends" are the main failure mode.** Dialect words whose MSA reading differs cause most errors. In «الولد **يعيّي** ياكل» ("the boy refuses to eat"), 7 of 8 models chose the MSA sense "is tired". The same pattern appears for «لا هنت» (an expression of thanks) and the future-tense prefix «بـ» in «بروح».
 4. **Newer releases do not guarantee better dialect coverage.** Qwen3-8B scores 27.4 points below Qwen2.5-7B under circular evaluation.
 5. **Some scores are mostly position bias.** Llama-3.1-8B selects option A on 107 of 150 questions (74% of all circular prompts), while A is the correct answer for only 35. Its circular score is 16.7.
-6. **Model-assisted question drafting produces easier items.** The second batch of 72 questions, written to be harder, was answered more accurately by most models than the first 78 (Qwen2.5-7B: 76% vs. 88%). Questions sourced from natural conversation are likely needed to increase difficulty.
-7. **Conversational dialect data does not teach dialect meaning.** LoRA fine-tuning Qwen2.5-1.5B on 3,544 Saudi-dialect conversations left its circular score unchanged (43.3 to 42.0). See [Fine-tuning experiment](#fine-tuning-experiment).
+6. **Conversational dialect data does not teach dialect meaning.** LoRA fine-tuning Qwen2.5-1.5B on 3,544 Saudi-dialect conversations left its circular score unchanged (43.3 to 42.0). See [Fine-tuning experiment](#fine-tuning-experiment).
 
 ### Example errors
 
